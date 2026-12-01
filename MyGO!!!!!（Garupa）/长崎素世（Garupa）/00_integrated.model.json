@@ -9486,7 +9486,7 @@
     "restore_costume": [
       {
         "name": "restore_001",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 001_hitareas.model.json 2",
+        "command": "remove_submodel 001_menu.model.json; add_submodel 001_costume.model.json 1; add_submodel 001_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9500,7 +9500,7 @@
       },
       {
         "name": "restore_002",
-        "command": "add_submodel 002_costume.model.json 1; add_submodel 002_hitareas.model.json 2",
+        "command": "remove_submodel 002_menu.model.json; add_submodel 002_costume.model.json 1; add_submodel 002_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9514,7 +9514,7 @@
       },
       {
         "name": "restore_003",
-        "command": "add_submodel 003_costume.model.json 1; add_submodel 003_hitareas.model.json 2",
+        "command": "remove_submodel 003_menu.model.json; add_submodel 003_costume.model.json 1; add_submodel 003_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9528,7 +9528,7 @@
       },
       {
         "name": "restore_004",
-        "command": "add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+        "command": "remove_submodel 004_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9542,7 +9542,7 @@
       },
       {
         "name": "restore_005",
-        "command": "add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+        "command": "remove_submodel 005_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9556,7 +9556,7 @@
       },
       {
         "name": "restore_006",
-        "command": "add_submodel 006_costume.model.json 1; add_submodel 006_hitareas.model.json 2",
+        "command": "remove_submodel 006_menu.model.json; add_submodel 006_costume.model.json 1; add_submodel 006_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9570,7 +9570,7 @@
       },
       {
         "name": "restore_007",
-        "command": "add_submodel 007_costume.model.json 1; add_submodel 007_hitareas.model.json 2",
+        "command": "remove_submodel 007_menu.model.json; add_submodel 007_costume.model.json 1; add_submodel 007_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9584,7 +9584,7 @@
       },
       {
         "name": "restore_008",
-        "command": "add_submodel 008_costume.model.json 1; add_submodel 008_hitareas.model.json 2",
+        "command": "remove_submodel 008_menu.model.json; add_submodel 008_costume.model.json 1; add_submodel 008_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9598,7 +9598,7 @@
       },
       {
         "name": "restore_009",
-        "command": "add_submodel 009_costume.model.json 1; add_submodel 009_hitareas.model.json 2",
+        "command": "remove_submodel 009_menu.model.json; add_submodel 009_costume.model.json 1; add_submodel 009_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9612,7 +9612,7 @@
       },
       {
         "name": "restore_010",
-        "command": "add_submodel 010_costume.model.json 1; add_submodel 010_hitareas.model.json 2",
+        "command": "remove_submodel 010_menu.model.json; add_submodel 010_costume.model.json 1; add_submodel 010_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9626,7 +9626,7 @@
       },
       {
         "name": "restore_011",
-        "command": "add_submodel 011_costume.model.json 1; add_submodel 011_hitareas.model.json 2",
+        "command": "remove_submodel 011_menu.model.json; add_submodel 011_costume.model.json 1; add_submodel 011_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9640,7 +9640,7 @@
       },
       {
         "name": "restore_012",
-        "command": "add_submodel 012_costume.model.json 1; add_submodel 012_hitareas.model.json 2",
+        "command": "remove_submodel 012_menu.model.json; add_submodel 012_costume.model.json 1; add_submodel 012_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9654,7 +9654,7 @@
       },
       {
         "name": "restore_013",
-        "command": "add_submodel 013_costume.model.json 1; add_submodel 013_hitareas.model.json 2",
+        "command": "remove_submodel 013_menu.model.json; add_submodel 013_costume.model.json 1; add_submodel 013_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9668,7 +9668,7 @@
       },
       {
         "name": "restore_014",
-        "command": "add_submodel 014_costume.model.json 1; add_submodel 014_hitareas.model.json 2",
+        "command": "remove_submodel 014_menu.model.json; add_submodel 014_costume.model.json 1; add_submodel 014_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9682,7 +9682,7 @@
       },
       {
         "name": "restore_015",
-        "command": "add_submodel 015_costume.model.json 1; add_submodel 015_hitareas.model.json 2",
+        "command": "remove_submodel 015_menu.model.json; add_submodel 015_costume.model.json 1; add_submodel 015_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9696,7 +9696,7 @@
       },
       {
         "name": "restore_016",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 016_hitareas.model.json 2",
+        "command": "remove_submodel 016_menu.model.json; add_submodel 016_costume.model.json 1; add_submodel 016_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9710,7 +9710,7 @@
       },
       {
         "name": "restore_017",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 017_hitareas.model.json 2",
+        "command": "remove_submodel 017_menu.model.json; add_submodel 017_costume.model.json 1; add_submodel 017_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -9724,7 +9724,7 @@
       },
       {
         "name": "restore_018",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 018_hitareas.model.json 2",
+        "command": "remove_submodel 018_menu.model.json; add_submodel 018_costume.model.json 1; add_submodel 018_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -22674,7 +22674,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_2#9": [
@@ -22683,7 +22695,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_002 ws_menu_mark_open#6; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 002_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_002 ws_menu_mark_open#6; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 002_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 2"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_3#9": [
@@ -22692,7 +22716,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_003 ws_menu_mark_open#6; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 003_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_003 ws_menu_mark_open#6; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 003_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 3"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_4#9": [
@@ -22701,7 +22737,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_004 ws_menu_mark_open#6; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 004_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_004 ws_menu_mark_open#6; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 004_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 4"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_5#9": [
@@ -22710,7 +22758,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_005 ws_menu_mark_open#6; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 005_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_005 ws_menu_mark_open#6; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 005_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 5"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_6#9": [
@@ -22719,7 +22779,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_006 ws_menu_mark_open#6; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 006_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_006 ws_menu_mark_open#6; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 006_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 6"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_7#9": [
@@ -22728,7 +22800,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_007 ws_menu_mark_open#6; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 007_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_007 ws_menu_mark_open#6; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 007_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 7"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_8#9": [
@@ -22737,7 +22821,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_008 ws_menu_mark_open#6; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 008_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_008 ws_menu_mark_open#6; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 008_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 8"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_9#9": [
@@ -22746,7 +22842,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_009 ws_menu_mark_open#6; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 009_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_009 ws_menu_mark_open#6; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 009_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 9"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_10#9": [
@@ -22755,7 +22863,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_010 ws_menu_mark_open#6; remove_submodel 010_hitareas.model.json; remove_submodel 010_menu.model.json; add_submodel 010_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_010 ws_menu_mark_open#6; remove_submodel 010_hitareas.model.json; remove_submodel 010_menu.model.json; add_submodel 010_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 10"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_11#9": [
@@ -22764,7 +22884,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_011 ws_menu_mark_open#6; remove_submodel 011_hitareas.model.json; remove_submodel 011_menu.model.json; add_submodel 011_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_011 ws_menu_mark_open#6; remove_submodel 011_hitareas.model.json; remove_submodel 011_menu.model.json; add_submodel 011_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 11"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_12#9": [
@@ -22773,7 +22905,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_012 ws_menu_mark_open#6; remove_submodel 012_hitareas.model.json; remove_submodel 012_menu.model.json; add_submodel 012_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_012 ws_menu_mark_open#6; remove_submodel 012_hitareas.model.json; remove_submodel 012_menu.model.json; add_submodel 012_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 12"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_13#9": [
@@ -22782,7 +22926,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_013 ws_menu_mark_open#6; remove_submodel 013_hitareas.model.json; remove_submodel 013_menu.model.json; add_submodel 013_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_013 ws_menu_mark_open#6; remove_submodel 013_hitareas.model.json; remove_submodel 013_menu.model.json; add_submodel 013_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 13"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_14#9": [
@@ -22791,7 +22947,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_014 ws_menu_mark_open#6; remove_submodel 014_hitareas.model.json; remove_submodel 014_menu.model.json; add_submodel 014_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_014 ws_menu_mark_open#6; remove_submodel 014_hitareas.model.json; remove_submodel 014_menu.model.json; add_submodel 014_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 14"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_open_menu_15#9": [
@@ -22800,7 +22968,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_015 ws_menu_mark_open#6; remove_submodel 015_hitareas.model.json; remove_submodel 015_menu.model.json; add_submodel 015_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_015 ws_menu_mark_open#6; remove_submodel 015_hitareas.model.json; remove_submodel 015_menu.model.json; add_submodel 015_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 15"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "ws_close_menu#6": [
@@ -23854,7 +24034,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_016 ws_menu_mark_open#6; remove_submodel 016_hitareas.model.json; remove_submodel 016_menu.model.json; add_submodel 016_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_016 ws_menu_mark_open#6; remove_submodel 016_hitareas.model.json; remove_submodel 016_menu.model.json; add_submodel 016_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 16"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "carrier_switch_016": [
@@ -24645,7 +24837,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_017 ws_menu_mark_open#6; remove_submodel 017_hitareas.model.json; remove_submodel 017_menu.model.json; add_submodel 017_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_017 ws_menu_mark_open#6; remove_submodel 017_hitareas.model.json; remove_submodel 017_menu.model.json; add_submodel 017_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 17"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ],
     "carrier_switch_017": [
@@ -25436,7 +25640,19 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_soyo_costume_018 ws_menu_mark_open#6; remove_submodel 018_hitareas.model.json; remove_submodel 018_menu.model.json; add_submodel 018_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_soyo_costume_018 ws_menu_mark_open#6; remove_submodel 018_hitareas.model.json; remove_submodel 018_menu.model.json; add_submodel 018_menu.model.json 3",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 18"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
       }
     ]
   },
