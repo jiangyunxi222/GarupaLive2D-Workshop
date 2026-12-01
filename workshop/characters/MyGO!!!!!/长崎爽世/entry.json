@@ -9,13 +9,13 @@
   "voiceCatalog": "workshop/characters/MyGO!!!!!/长崎爽世/resources.json",
   "metadata": "workshop/characters/MyGO!!!!!/长崎爽世/metadata.json",
   "preview": "workshop/characters/MyGO!!!!!/长崎爽世/cover.png",
-  "coverCostume": 16,
-  "coverSha256": "5d7ca864bf5b8dbcc1febff913081fdd73d78b0e04f10c429b4357cbb7175775",
+  "coverCostume": 18,
+  "coverSha256": "466c6ae5dec8937102e9f688ceceeb88fddacf0dac645ac28bf8128ca25c865c",
   "counts": {
-    "costumes": 16,
+    "costumes": 18,
     "voices": 30,
-    "actions": 737,
-    "expressions": 508
+    "actions": 851,
+    "expressions": 574
   },
   "release": {
     "state": "published",

@@ -9,13 +9,13 @@
   "voiceCatalog": "workshop/characters/MyGO!!!!!/千早爱音/resources.json",
   "metadata": "workshop/characters/MyGO!!!!!/千早爱音/metadata.json",
   "preview": "workshop/characters/MyGO!!!!!/千早爱音/cover.png",
-  "coverCostume": 1,
-  "coverSha256": "fe88d1a28a009968ce97f49df7f6ae45d7981040bfd93d8a25a8fc45abe8d873",
+  "coverCostume": 18,
+  "coverSha256": "dd9a26cc72287b548069456fd3339c9b5c25d97b4eb283ee7a67fb9c1cc09fdb",
   "counts": {
-    "costumes": 17,
+    "costumes": 18,
     "voices": 30,
-    "actions": 691,
-    "expressions": 476
+    "actions": 734,
+    "expressions": 504
   },
   "release": {
     "state": "published",

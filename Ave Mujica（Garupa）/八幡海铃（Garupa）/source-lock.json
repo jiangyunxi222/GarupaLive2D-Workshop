@@ -27,6 +27,68 @@
       "provider": "bestdori",
       "server": "jp",
       "folder": "339_event_297_story_01"
+    },
+    {
+      "file": "005_costume.model.json",
+      "provider": "community",
+      "archive": "umiri-winter-shared-masks.zip",
+      "archive_sha256": "b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522",
+      "member": "model.json",
+      "authors": [
+        "钢板爱肘击"
+      ],
+      "assembly": {
+        "archive": "海铃冬装.zip",
+        "composition": "umiri-winter/umiri.wmdl",
+        "components": [
+          "umiri-winter/5/casual-2023/model.json",
+          "umiri-winter/4/006_casual_winter-2023/model.json",
+          "umiri-winter/3/casual-2023/model.json",
+          "umiri-winter/2/006_casual_winter-2023/model.json",
+          "umiri-winter/1/casual-2023/model.json"
+        ],
+        "visibleModelLayersInSource": 5,
+        "mergedMeshCount": 388,
+        "removedTransparentMeshes": 647,
+        "textureSlots": 10,
+        "clippingGroups": 27,
+        "sharedActionGroups": 46,
+        "sharedExpressions": 12,
+        "idle": "umiri/idle01",
+        "sourceOffsets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "eyeDonor": [],
+        "physicsTargetsWithConflicts": [
+          [
+            "PARAM_CLOTHES_A"
+          ],
+          [
+            "PARAM_CLOTHES_B"
+          ]
+        ],
+        "originalSha256": "3cb00f751f359072c89dfafdbc329cedd0ce58fd3877404eff627b7061d115cb",
+        "derivedModelSha256": "d3dbc7a504c873e92baf12d8eace08d12bee89024107ed98140bc1187bb0bd78"
+      }
     }
   ],
   "assets": {
@@ -323,6 +385,204 @@
     ],
     "assets/textures/f7687f1f79ac215e56a32c5533f5b896.png": [
       "https://bestdori.com/assets/jp/live2d/chara/339_general_rip/texture_00.png"
+    ],
+    "assets/models/community_d3dbc7a504c873e92baf12d8.moc": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#garment.moc"
+    ],
+    "assets/textures/community_edb59f37600634fadab4e664.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#edb59f37600634fadab4e664606eb7a925d23735aebc039c8c4e682b63ec40ff.png"
+    ],
+    "assets/textures/community_a2664fe1a6941242dd274220.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#a2664fe1a6941242dd274220bcfcd94e42f75bc20d3fba99e15600b559a164c0.png"
+    ],
+    "assets/textures/community_f9d9651542e1bb25c2742047.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#f9d9651542e1bb25c2742047af0b51df3fa68c7b759f738f955176c47987254d.png"
+    ],
+    "assets/textures/community_31641392a39c674cb79f31de.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#31641392a39c674cb79f31de9892b011e87cd0115caabc89d0b1bfe2c46f32c3.png"
+    ],
+    "assets/textures/community_0dd43722b8eaf6217bcfac2a.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#0dd43722b8eaf6217bcfac2a14c861614ad773a3f7e44c5d691a6ff14e645483.png"
+    ],
+    "assets/textures/community_d92eb586e05fb051b93ba567.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#d92eb586e05fb051b93ba5674ef6187424e5615372d616d1d1d45aa5cd0a38f0.png"
+    ],
+    "assets/textures/community_3de20cfb3530b3d6b7883f11.png": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#3de20cfb3530b3d6b7883f11eeb76fe462a496fe28bc86426f1de78ee0d55231.png"
+    ],
+    "assets/configs/community_324a9b8a35292b37330c09c9.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#324a9b8a35292b37330c09c9ee6d394ad0bf67e331d351cde0d296b59244d08c.json"
+    ],
+    "assets/motions/community_70a47d3536a31c006eb01015.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#70a47d3536a31c006eb010159b34aa00d63e87dcd48843ce6c7e012e52b36979.mtn"
+    ],
+    "assets/motions/community_fbb6851e8d05a7307fcc42db.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#fbb6851e8d05a7307fcc42dbdd6ba6519a7d318b98005f4585b0b6a6d7f03c80.mtn"
+    ],
+    "assets/motions/community_fb2cc178ff9e71410a3da28b.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#fb2cc178ff9e71410a3da28b36db6e66e47de3d94ecb3f7eee40ec6ed3595811.mtn"
+    ],
+    "assets/motions/community_b8aee92611dfaefd77b38286.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#b8aee92611dfaefd77b3828607de084b7f5761cc5e1cf40b1ba47e0c91ec250d.mtn"
+    ],
+    "assets/motions/community_57209f9d2acdc3fd628bdcb6.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#57209f9d2acdc3fd628bdcb6d8424256977945a82328ea349363c3fcee8ffbd6.mtn"
+    ],
+    "assets/motions/community_0bd190a21eca81c0cd13bf5d.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#0bd190a21eca81c0cd13bf5db53f73b93cbba0b5bafef4051d1deb1ff062a1c6.mtn"
+    ],
+    "assets/motions/community_f1ab39c77b026a948f5d41d6.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#f1ab39c77b026a948f5d41d665c167d17db1b39e31c6a82d226034b8c2b6e78c.mtn"
+    ],
+    "assets/motions/community_bc10c8bfe047703b632af133.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#bc10c8bfe047703b632af1337074d1aa0616b8d86a81c1aac1abc963feb1ebd7.mtn"
+    ],
+    "assets/motions/community_111ed0f6b4ad454f7bb92553.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#111ed0f6b4ad454f7bb92553f40c5e57efc7f08e156cf1e04d833fe7d300253d.mtn"
+    ],
+    "assets/motions/community_70ba1785862bedd8174c6d55.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#70ba1785862bedd8174c6d55f17941d765694bbea808e1256df4f6804446d55a.mtn"
+    ],
+    "assets/motions/community_333ae3b60a1e507302325c37.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#333ae3b60a1e507302325c37ca8ce7f1135d78645b3b5150f9533542c88173d5.mtn"
+    ],
+    "assets/motions/community_2605b5f491cf893bdba19dc1.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#2605b5f491cf893bdba19dc1fe1a4ff0fceccb94b141a2e4240185f85e970c92.mtn"
+    ],
+    "assets/motions/community_116ca2ee2c4a89f9e03c08b4.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#116ca2ee2c4a89f9e03c08b42bd64f7dfef773e6ca933983234688bca6b4ef89.mtn"
+    ],
+    "assets/motions/community_bc59e9daf369b73fa15138fd.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#bc59e9daf369b73fa15138fd5a68015a4de85d01a432e62ed6233f945b801bcc.mtn"
+    ],
+    "assets/motions/community_0470605d31df0bb1abd97487.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#0470605d31df0bb1abd974872d1ef6355cff82b90aca24e21edfc4ba67674532.mtn"
+    ],
+    "assets/motions/community_6a4d8ce904c0caf43edb1800.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#6a4d8ce904c0caf43edb1800b3e37825e107001b20a22f37cd0c7116d95b7891.mtn"
+    ],
+    "assets/motions/community_be4563772ae776e7336eba01.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#be4563772ae776e7336eba011f845d2597ec09c70d0fd64b372b6477d33a5628.mtn"
+    ],
+    "assets/motions/community_12fbcabf8c1113d092e45d1f.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#12fbcabf8c1113d092e45d1fdb975d7164bc2d4d1d20fb494217ae09d90cccd8.mtn"
+    ],
+    "assets/motions/community_858b82b8f0c676de03ec59a2.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#858b82b8f0c676de03ec59a2750570779bce05bc20fc73866fe2fa0c589e4e4b.mtn"
+    ],
+    "assets/motions/community_a2fa5d83204a34f3234ffc17.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#a2fa5d83204a34f3234ffc17a7137f9244f95bbd9ab48b91f1281b6bee8e33c1.mtn"
+    ],
+    "assets/motions/community_0a7f1ea455c540313ae7cca2.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#0a7f1ea455c540313ae7cca2fc459402eb53f3d46f261987701543820f59019a.mtn"
+    ],
+    "assets/motions/community_19391a89ab0e6d8722dbb903.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#19391a89ab0e6d8722dbb903939045679d44486be34c6b8b40467dfe29198584.mtn"
+    ],
+    "assets/motions/community_f5a6bf4f31994f8b58f32c31.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#f5a6bf4f31994f8b58f32c31290481b3390d0694c45f78fb799e0f95d1ccaa7c.mtn"
+    ],
+    "assets/motions/community_fbced69ffa4eae8bc05993b5.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#fbced69ffa4eae8bc05993b5bb8944c414cce0ebb762161f40f045d49ded28fe.mtn"
+    ],
+    "assets/motions/community_7122043fee99b785be841f91.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#7122043fee99b785be841f916c688a34005320ce2366fa5e5d0aa709d52323d7.mtn"
+    ],
+    "assets/motions/community_d2c06d117beca653ec9995ea.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#d2c06d117beca653ec9995ead05ced9f1b74d2f9fd41752c326ae1f9a6e99c7c.mtn"
+    ],
+    "assets/motions/community_172620a4fa9c42c3c1b9bdcd.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#172620a4fa9c42c3c1b9bdcd7ec042fe82311d5120d7d105659c9ba3a8d2e43e.mtn"
+    ],
+    "assets/motions/community_65accc36541876a989b373d6.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#65accc36541876a989b373d6539066413966883f3440af92c1d94a9fb81820ae.mtn"
+    ],
+    "assets/motions/community_b18ded58b5bb62a3d90c95e3.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#b18ded58b5bb62a3d90c95e3027706cf0b50fc135e2121e87061bf7b8d18db58.mtn"
+    ],
+    "assets/motions/community_1324dbe8d2f334b175ef9a13.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#1324dbe8d2f334b175ef9a137413b7454a19ff315a371bcaaa20b5b31347de8c.mtn"
+    ],
+    "assets/motions/community_7e2c72449182ee2b7ef45814.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#7e2c72449182ee2b7ef45814895981b0d120e5cbf88a52b5aa9ceafea7f07801.mtn"
+    ],
+    "assets/motions/community_23c693e9f2a2bff71ad89944.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#23c693e9f2a2bff71ad89944f49916fe61c2e1469b47777a2474da0b7f59c718.mtn"
+    ],
+    "assets/motions/community_fcdba587b3599040b723a4f6.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#fcdba587b3599040b723a4f6abcd4f3d26b88bc72f2968c4be33cdf105d422b2.mtn"
+    ],
+    "assets/motions/community_fdd3ca2a20c739ded4e03f19.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#fdd3ca2a20c739ded4e03f19d0ad76f042b69cebbedbee9f5e5da450062d86f9.mtn"
+    ],
+    "assets/motions/community_1ecf1b6ae1d5e4f462300016.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#1ecf1b6ae1d5e4f4623000161f4d12fdb991da62eaa4964772648cee902d3e71.mtn"
+    ],
+    "assets/motions/community_bb8001c7e5235bf7170a0561.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#bb8001c7e5235bf7170a05618237ff7f3ffb78eeba08258cda48aeb05dec92aa.mtn"
+    ],
+    "assets/motions/community_e20976a8dc3a796bd0c9d42d.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e20976a8dc3a796bd0c9d42d6a8cecc2916071ba6c0de360491539ef892a9ce6.mtn"
+    ],
+    "assets/motions/community_e3e54d4624c8c1f1d4229294.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e3e54d4624c8c1f1d42292945b310db98226be3029bdeefd87da69e32d56956a.mtn"
+    ],
+    "assets/motions/community_e1eb20b77cb4fbae0499261b.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e1eb20b77cb4fbae0499261b14bbd0bc4ea9de8aa4a3b120c4467684ba0210c8.mtn"
+    ],
+    "assets/motions/community_311ad90b13af6331984bec6c.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#311ad90b13af6331984bec6cee712620d4eee181049cac595e3b663a9d7738d2.mtn"
+    ],
+    "assets/motions/community_d52383bf4f0d455bbd4bd806.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#d52383bf4f0d455bbd4bd806bf00b891d77d6d4cfbf416c6552855798c343d6e.mtn"
+    ],
+    "assets/motions/community_70ec2153fffc9c7003338833.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#70ec2153fffc9c70033388334dc230f40f18aa3b62bffa893643a179d58af638.mtn"
+    ],
+    "assets/motions/community_121ab49a4ec30219398070bf.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#121ab49a4ec30219398070bf8be91e0fd717e8e5f7f05699f79911e79849ceee.mtn"
+    ],
+    "assets/motions/community_6ad209a2dfaca9862e3508b3.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#6ad209a2dfaca9862e3508b374651e9db7b8e0d7e14de1d34b65289d298519d0.mtn"
+    ],
+    "assets/motions/community_c35c0d1e67079a9bd2ad4897.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#c35c0d1e67079a9bd2ad4897a484ab21d0cb60232a9c78b891df2949e907d9e7.mtn"
+    ],
+    "assets/motions/community_6d4cd2d85f8bb6dab3dd3044.mtn": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#6d4cd2d85f8bb6dab3dd3044c807b72c103f38b9a31d48778b97edb935f04ed0.mtn"
+    ],
+    "assets/expressions/community_856b044083e02f91e3d49a03.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#856b044083e02f91e3d49a030c4b7cab7c451f1fcd8da7ec7dae9123e0a69d92.json"
+    ],
+    "assets/expressions/community_70bd4909e97a7a6711eb44b7.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#70bd4909e97a7a6711eb44b7fe2dcbc9805b4592f519c495b58e593476a14c4f.json"
+    ],
+    "assets/expressions/community_8308911575454c1d0d44c66a.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#8308911575454c1d0d44c66af0205bce6de8eaef70d41b9e3ae68fc5604b67e8.json"
+    ],
+    "assets/expressions/community_eab25f9b45eae0d03701a812.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#eab25f9b45eae0d03701a81274b7396dd01310cb55c7f5a4029ac0583e7abc62.json"
+    ],
+    "assets/expressions/community_e058cc4f61192cdf3fc1c389.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e058cc4f61192cdf3fc1c389c64859197ca933b79a68843961cbd038e91d089f.json"
+    ],
+    "assets/expressions/community_b03fa146ed0b2f7dbda55428.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#b03fa146ed0b2f7dbda554285058673e1c17f23a5d68115c789c9f295b61644c.json"
+    ],
+    "assets/expressions/community_e5a7a992d4d12e202435ce79.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e5a7a992d4d12e202435ce7966698b67415a5a3c6afeb8458cd751936969c7bb.json"
+    ],
+    "assets/expressions/community_0f9cf882ff5ab8e8e9f6fd21.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#0f9cf882ff5ab8e8e9f6fd2126fa887bf46f2fa3d535739b154cf07b0fc1a581.json"
+    ],
+    "assets/expressions/community_e58204e637b3252f3332e2e6.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#e58204e637b3252f3332e2e68a444b7b49b1d66a0958708a57eeff205d105373.json"
+    ],
+    "assets/expressions/community_b4052c02ed661c62d6df4bd3.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#b4052c02ed661c62d6df4bd31db7c8de9709e7ad0945f4ba4fc154e76aa7a475.json"
+    ],
+    "assets/expressions/community_86168d1b40d90c4042bf1db5.json": [
+      "archive-sha256:b5fec9e123d97453b6cdde6bd72d27c45fff55c94b4faec6065bab73dc3b6522#86168d1b40d90c4042bf1db569c1f49ffa56013ae8e7931e94c44400d56dba96.json"
     ]
   }
 }

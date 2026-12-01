@@ -2451,6 +2451,653 @@
       },
       "cubism3": false,
       "modelId": "garupa_l2d_carrier_umiri_costume_004"
+    },
+    {
+      "id": 5,
+      "name": "社区衣装 · 冬装",
+      "file": "005_costume.model.json",
+      "flag": "heart_fav_b5fec9e123d97453",
+      "actions": [
+        {
+          "id": 0,
+          "name": "idle",
+          "flag": "heart_fav_0a164ae6f517e2ca",
+          "group": "ui_motion_body",
+          "motion": "motion_000",
+          "file": "assets/motions/community_70a47d3536a31c006eb01015.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 1,
+          "name": "umiri/angry01",
+          "flag": "heart_fav_28588ab12a146b44",
+          "group": "ui_motion_body",
+          "motion": "motion_001",
+          "file": "assets/motions/community_fbb6851e8d05a7307fcc42db.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 2,
+          "name": "umiri/angry02",
+          "flag": "heart_fav_ef683da5d6224985",
+          "group": "ui_motion_body",
+          "motion": "motion_002",
+          "file": "assets/motions/community_fb2cc178ff9e71410a3da28b.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 3,
+          "name": "umiri/bow",
+          "flag": "heart_fav_220d7debc69ce572",
+          "group": "ui_motion_body",
+          "motion": "motion_003",
+          "file": "assets/motions/community_b8aee92611dfaefd77b38286.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 4,
+          "name": "umiri/bye01",
+          "flag": "heart_fav_9e407bc09dd1598b",
+          "group": "ui_motion_body",
+          "motion": "motion_004",
+          "file": "assets/motions/community_57209f9d2acdc3fd628bdcb6.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 5,
+          "name": "umiri/kime01",
+          "flag": "heart_fav_6b6a0f0264cdeeae",
+          "group": "ui_motion_body",
+          "motion": "motion_005",
+          "file": "assets/motions/community_0bd190a21eca81c0cd13bf5d.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 6,
+          "name": "umiri/maskon_angry01",
+          "flag": "heart_fav_b29923864516fc6b",
+          "group": "ui_motion_body",
+          "motion": "motion_006",
+          "file": "assets/motions/community_f1ab39c77b026a948f5d41d6.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 7,
+          "name": "umiri/maskon_angry02",
+          "flag": "heart_fav_ec7105109f08b891",
+          "group": "ui_motion_body",
+          "motion": "motion_007",
+          "file": "assets/motions/community_bc10c8bfe047703b632af133.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 8,
+          "name": "umiri/maskon_bow",
+          "flag": "heart_fav_50a573cf926ee904",
+          "group": "ui_motion_body",
+          "motion": "motion_008",
+          "file": "assets/motions/community_111ed0f6b4ad454f7bb92553.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 9,
+          "name": "umiri/maskon_bye01",
+          "flag": "heart_fav_cc796a56ac6515ac",
+          "group": "ui_motion_body",
+          "motion": "motion_009",
+          "file": "assets/motions/community_70ba1785862bedd8174c6d55.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 10,
+          "name": "umiri/maskon_kime01",
+          "flag": "heart_fav_d544824f2f78e596",
+          "group": "ui_motion_body",
+          "motion": "motion_010",
+          "file": "assets/motions/community_2605b5f491cf893bdba19dc1.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 11,
+          "name": "umiri/maskon_nf01",
+          "flag": "heart_fav_2d501098ef85cc54",
+          "group": "ui_motion_body",
+          "motion": "motion_011",
+          "file": "assets/motions/community_116ca2ee2c4a89f9e03c08b4.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 12,
+          "name": "umiri/maskon_nf02",
+          "flag": "heart_fav_23ab740361745e54",
+          "group": "ui_motion_body",
+          "motion": "motion_012",
+          "file": "assets/motions/community_bc59e9daf369b73fa15138fd.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 13,
+          "name": "umiri/maskon_nf03",
+          "flag": "heart_fav_d41f434e664bab20",
+          "group": "ui_motion_body",
+          "motion": "motion_013",
+          "file": "assets/motions/community_0470605d31df0bb1abd97487.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 14,
+          "name": "umiri/maskon_nf04",
+          "flag": "heart_fav_e0631b1b3a1fd414",
+          "group": "ui_motion_body",
+          "motion": "motion_014",
+          "file": "assets/motions/community_6a4d8ce904c0caf43edb1800.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 15,
+          "name": "umiri/maskon_nf05",
+          "flag": "heart_fav_6e668d1d32b9e925",
+          "group": "ui_motion_body",
+          "motion": "motion_015",
+          "file": "assets/motions/community_be4563772ae776e7336eba01.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 16,
+          "name": "umiri/maskon_nf_left01",
+          "flag": "heart_fav_07c71bca64c4dae7",
+          "group": "ui_motion_body",
+          "motion": "motion_016",
+          "file": "assets/motions/community_12fbcabf8c1113d092e45d1f.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 17,
+          "name": "umiri/maskon_nf_right01",
+          "flag": "heart_fav_bd9126b9ecb77a95",
+          "group": "ui_motion_body",
+          "motion": "motion_017",
+          "file": "assets/motions/community_858b82b8f0c676de03ec59a2.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 18,
+          "name": "umiri/maskon_sad01",
+          "flag": "heart_fav_8378d130e83c5562",
+          "group": "ui_motion_body",
+          "motion": "motion_018",
+          "file": "assets/motions/community_a2fa5d83204a34f3234ffc17.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 19,
+          "name": "umiri/maskon_serious01",
+          "flag": "heart_fav_9982902517416285",
+          "group": "ui_motion_body",
+          "motion": "motion_019",
+          "file": "assets/motions/community_0a7f1ea455c540313ae7cca2.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 20,
+          "name": "umiri/maskon_sigh01",
+          "flag": "heart_fav_505aaf455fcb216b",
+          "group": "ui_motion_body",
+          "motion": "motion_020",
+          "file": "assets/motions/community_19391a89ab0e6d8722dbb903.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 21,
+          "name": "umiri/maskon_smile01",
+          "flag": "heart_fav_2b708a400039a1e1",
+          "group": "ui_motion_body",
+          "motion": "motion_021",
+          "file": "assets/motions/community_f5a6bf4f31994f8b58f32c31.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 22,
+          "name": "umiri/maskon_smile02",
+          "flag": "heart_fav_4bd0fade3e946769",
+          "group": "ui_motion_body",
+          "motion": "motion_022",
+          "file": "assets/motions/community_fbced69ffa4eae8bc05993b5.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 23,
+          "name": "umiri/maskon_smile03",
+          "flag": "heart_fav_3967d55d6424e012",
+          "group": "ui_motion_body",
+          "motion": "motion_023",
+          "file": "assets/motions/community_7122043fee99b785be841f91.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 24,
+          "name": "umiri/maskon_smile04",
+          "flag": "heart_fav_3707cb18b42faea6",
+          "group": "ui_motion_body",
+          "motion": "motion_024",
+          "file": "assets/motions/community_d2c06d117beca653ec9995ea.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 25,
+          "name": "umiri/maskon_smile05",
+          "flag": "heart_fav_c61b7db2c8dfb748",
+          "group": "ui_motion_body",
+          "motion": "motion_025",
+          "file": "assets/motions/community_172620a4fa9c42c3c1b9bdcd.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 26,
+          "name": "umiri/maskon_surprised01",
+          "flag": "heart_fav_bdb0032bb003c3af",
+          "group": "ui_motion_body",
+          "motion": "motion_026",
+          "file": "assets/motions/community_65accc36541876a989b373d6.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 27,
+          "name": "umiri/maskon_thinking01",
+          "flag": "heart_fav_325279a485a74ab4",
+          "group": "ui_motion_body",
+          "motion": "motion_027",
+          "file": "assets/motions/community_b18ded58b5bb62a3d90c95e3.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 28,
+          "name": "umiri/nf01",
+          "flag": "heart_fav_9a1447290970844d",
+          "group": "ui_motion_body",
+          "motion": "motion_028",
+          "file": "assets/motions/community_1324dbe8d2f334b175ef9a13.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 29,
+          "name": "umiri/nf02",
+          "flag": "heart_fav_85381dd4c50e2b6a",
+          "group": "ui_motion_body",
+          "motion": "motion_029",
+          "file": "assets/motions/community_7e2c72449182ee2b7ef45814.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 30,
+          "name": "umiri/nf03",
+          "flag": "heart_fav_62731b8d0d84674f",
+          "group": "ui_motion_body",
+          "motion": "motion_030",
+          "file": "assets/motions/community_23c693e9f2a2bff71ad89944.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 31,
+          "name": "umiri/nf04",
+          "flag": "heart_fav_0cfa79cc05fd5498",
+          "group": "ui_motion_body",
+          "motion": "motion_031",
+          "file": "assets/motions/community_fcdba587b3599040b723a4f6.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 32,
+          "name": "umiri/nf05",
+          "flag": "heart_fav_6d747deb8564fb26",
+          "group": "ui_motion_body",
+          "motion": "motion_032",
+          "file": "assets/motions/community_fdd3ca2a20c739ded4e03f19.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 33,
+          "name": "umiri/nf_left01",
+          "flag": "heart_fav_be799d27f103a791",
+          "group": "ui_motion_body",
+          "motion": "motion_033",
+          "file": "assets/motions/community_1ecf1b6ae1d5e4f462300016.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 34,
+          "name": "umiri/nf_right01",
+          "flag": "heart_fav_e7c2eadba704cfaf",
+          "group": "ui_motion_body",
+          "motion": "motion_034",
+          "file": "assets/motions/community_bb8001c7e5235bf7170a0561.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 35,
+          "name": "umiri/sad01",
+          "flag": "heart_fav_65f52519e92e43c4",
+          "group": "ui_motion_body",
+          "motion": "motion_035",
+          "file": "assets/motions/community_e20976a8dc3a796bd0c9d42d.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 36,
+          "name": "umiri/serious01",
+          "flag": "heart_fav_01026c4c93d38949",
+          "group": "ui_motion_body",
+          "motion": "motion_036",
+          "file": "assets/motions/community_e3e54d4624c8c1f1d4229294.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 37,
+          "name": "umiri/sigh01",
+          "flag": "heart_fav_899881a0e9330e79",
+          "group": "ui_motion_body",
+          "motion": "motion_037",
+          "file": "assets/motions/community_e1eb20b77cb4fbae0499261b.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 38,
+          "name": "umiri/smile01",
+          "flag": "heart_fav_e88572a49f57221a",
+          "group": "ui_motion_body",
+          "motion": "motion_038",
+          "file": "assets/motions/community_311ad90b13af6331984bec6c.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 39,
+          "name": "umiri/smile02",
+          "flag": "heart_fav_c4dbf78da584c2cd",
+          "group": "ui_motion_body",
+          "motion": "motion_039",
+          "file": "assets/motions/community_d52383bf4f0d455bbd4bd806.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 40,
+          "name": "umiri/smile03",
+          "flag": "heart_fav_9aadf169a4db2c1c",
+          "group": "ui_motion_body",
+          "motion": "motion_040",
+          "file": "assets/motions/community_70ec2153fffc9c7003338833.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 41,
+          "name": "umiri/smile04",
+          "flag": "heart_fav_9430d98ecb05372b",
+          "group": "ui_motion_body",
+          "motion": "motion_041",
+          "file": "assets/motions/community_121ab49a4ec30219398070bf.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 42,
+          "name": "umiri/smile05",
+          "flag": "heart_fav_268668ccdcc608da",
+          "group": "ui_motion_body",
+          "motion": "motion_042",
+          "file": "assets/motions/community_6ad209a2dfaca9862e3508b3.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 43,
+          "name": "umiri/surprised01",
+          "flag": "heart_fav_9fe91b70cee7272a",
+          "group": "ui_motion_body",
+          "motion": "motion_043",
+          "file": "assets/motions/community_c35c0d1e67079a9bd2ad4897.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        },
+        {
+          "id": 44,
+          "name": "umiri/thinking01",
+          "flag": "heart_fav_f9c340be5b6851d8",
+          "group": "ui_motion_body",
+          "motion": "motion_044",
+          "file": "assets/motions/community_6d4cd2d85f8bb6dab3dd3044.mtn",
+          "category": "body",
+          "fadeIn": 500,
+          "fadeOut": 1000
+        }
+      ],
+      "expressions": [
+        {
+          "id": 0,
+          "name": "umiri/angry01",
+          "group": "ui_expression#3",
+          "motion": "exp_000",
+          "file": "assets/expressions/community_856b044083e02f91e3d49a03.json",
+          "flag": "heart_fav_dbb7157d31ca99fc"
+        },
+        {
+          "id": 1,
+          "name": "umiri/default",
+          "group": "ui_expression#3",
+          "motion": "exp_001",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_801997ab66f288c1"
+        },
+        {
+          "id": 2,
+          "name": "umiri/idle01",
+          "group": "ui_expression#3",
+          "motion": "exp_002",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_801997ab66f288c1"
+        },
+        {
+          "id": 3,
+          "name": "umiri/sad01",
+          "group": "ui_expression#3",
+          "motion": "exp_003",
+          "file": "assets/expressions/community_8308911575454c1d0d44c66a.json",
+          "flag": "heart_fav_bfdeb98def549cb5"
+        },
+        {
+          "id": 4,
+          "name": "umiri/serious01",
+          "group": "ui_expression#3",
+          "motion": "exp_004",
+          "file": "assets/expressions/community_eab25f9b45eae0d03701a812.json",
+          "flag": "heart_fav_eac2798e9fb5c74f"
+        },
+        {
+          "id": 5,
+          "name": "umiri/sigh01",
+          "group": "ui_expression#3",
+          "motion": "exp_005",
+          "file": "assets/expressions/community_e058cc4f61192cdf3fc1c389.json",
+          "flag": "heart_fav_cb25e656c6e2ca45"
+        },
+        {
+          "id": 6,
+          "name": "umiri/smile01",
+          "group": "ui_expression#3",
+          "motion": "exp_006",
+          "file": "assets/expressions/community_b03fa146ed0b2f7dbda55428.json",
+          "flag": "heart_fav_d5fcb7ba580f7333"
+        },
+        {
+          "id": 7,
+          "name": "umiri/smile02",
+          "group": "ui_expression#3",
+          "motion": "exp_007",
+          "file": "assets/expressions/community_e5a7a992d4d12e202435ce79.json",
+          "flag": "heart_fav_074f88ec190cdd28"
+        },
+        {
+          "id": 8,
+          "name": "umiri/smile03",
+          "group": "ui_expression#3",
+          "motion": "exp_008",
+          "file": "assets/expressions/community_0f9cf882ff5ab8e8e9f6fd21.json",
+          "flag": "heart_fav_ef1c3b3721a504b5"
+        },
+        {
+          "id": 9,
+          "name": "umiri/smile04",
+          "group": "ui_expression#3",
+          "motion": "exp_009",
+          "file": "assets/expressions/community_e58204e637b3252f3332e2e6.json",
+          "flag": "heart_fav_1a6dcd3644f7b419"
+        },
+        {
+          "id": 10,
+          "name": "umiri/smile05",
+          "group": "ui_expression#3",
+          "motion": "exp_010",
+          "file": "assets/expressions/community_b4052c02ed661c62d6df4bd3.json",
+          "flag": "heart_fav_b0e5885b78072b68"
+        },
+        {
+          "id": 11,
+          "name": "umiri/surprised01",
+          "group": "ui_expression#3",
+          "motion": "exp_011",
+          "file": "assets/expressions/community_86168d1b40d90c4042bf1db5.json",
+          "flag": "heart_fav_739b7feba09a0dce"
+        }
+      ],
+      "hitRegions": {
+        "expression": [
+          654.9106505634918,
+          170.47662386302156,
+          1298.286424123322,
+          570.1756003698896
+        ],
+        "voice": [
+          746.8214753577533,
+          570.1756003698896,
+          1206.3755993290604,
+          1000.6206519926704
+        ],
+        "body": [
+          700.8660629606226,
+          1000.6206519926704,
+          1252.3310117261913,
+          1537.0461602190385
+        ],
+        "left": [
+          1252.3310117261913,
+          1000.6206519926704,
+          1803.7959604917596,
+          2054.313614580179
+        ],
+        "right": [
+          149.401114195054,
+          1000.6206519926704,
+          700.8660629606226,
+          2054.313614580179
+        ],
+        "wardrobe": [
+          700.8660629606226,
+          1537.0461602190385,
+          1252.3310117261913,
+          2054.313614580179
+        ],
+        "menu": [
+          585.9775319677958,
+          2054.313614580179,
+          1367.219542719018,
+          2965.6197587008737
+        ]
+      },
+      "cubism3": false,
+      "modelId": "garupa_l2d_carrier_umiri_costume_005"
     }
   ],
   "voices": [
