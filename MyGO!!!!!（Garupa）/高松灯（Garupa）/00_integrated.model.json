@@ -639,6 +639,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 001_costume.model.json 1; add_submodel 001_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 1"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 001_costume.model.json 1; add_submodel 001_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 1"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_001": [
@@ -1197,6 +1265,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 2"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 2"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 002_costume.model.json 1; add_submodel 002_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 2"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 2"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 002_costume.model.json 1; add_submodel 002_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -1799,6 +1935,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 003_costume.model.json 1; add_submodel 003_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 3"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 3"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 003_costume.model.json 1; add_submodel 003_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 3"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 3"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_003": [
@@ -2357,6 +2561,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 4"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 4"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 4"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 4"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 004_costume.model.json 1; add_submodel 004_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -2959,6 +3231,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 5"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 5"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 005_costume.model.json 1; add_submodel 005_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 5"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 5"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_005": [
@@ -3517,6 +3857,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 6"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 6"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 006_costume.model.json 1; add_submodel 006_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 6"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 6"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 006_costume.model.json 1; add_submodel 006_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -4119,6 +4527,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 007_costume.model.json 1; add_submodel 007_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 7"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 7"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 007_costume.model.json 1; add_submodel 007_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 7"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 7"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_007": [
@@ -4677,6 +5153,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 8"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 8"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 008_costume.model.json 1; add_submodel 008_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 8"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 8"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 008_costume.model.json 1; add_submodel 008_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -5279,6 +5823,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 009_costume.model.json 1; add_submodel 009_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 9"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 9"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 009_costume.model.json 1; add_submodel 009_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 9"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 9"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_009": [
@@ -5837,6 +6449,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 10"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 10"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 010_costume.model.json 1; add_submodel 010_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 10"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 10"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 010_costume.model.json 1; add_submodel 010_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -6439,6 +7119,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 011_costume.model.json 1; add_submodel 011_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 11"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 11"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 011_costume.model.json 1; add_submodel 011_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 11"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 11"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_011": [
@@ -6997,6 +7745,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 12"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 12"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 012_costume.model.json 1; add_submodel 012_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 12"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 12"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 012_costume.model.json 1; add_submodel 012_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -7599,6 +8415,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 013_costume.model.json 1; add_submodel 013_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 13"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 13"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 013_costume.model.json 1; add_submodel 013_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 13"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 13"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_013": [
@@ -8157,6 +9041,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 14"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 14"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 014_costume.model.json 1; add_submodel 014_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 14"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 14"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 014_costume.model.json 1; add_submodel 014_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -8759,6 +9711,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 015_costume.model.json 1; add_submodel 015_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 15"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 15"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 015_costume.model.json 1; add_submodel 015_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 15"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 15"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_015": [
@@ -9317,6 +10337,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 16"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 16"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 016_costume.model.json 1; add_submodel 016_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 16"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 16"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 016_costume.model.json 1; add_submodel 016_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -9919,6 +11007,74 @@
             "code": "assign 1"
           }
         ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 017_costume.model.json 1; add_submodel 017_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 17"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 17"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 017_costume.model.json 1; add_submodel 017_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 17"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 17"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
       }
     ],
     "carrier_switch_017": [
@@ -10477,6 +11633,74 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 17"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 18"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 018_costume.model.json 1; add_submodel 018_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 18"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 018_costume.model.json 1; add_submodel 018_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           },
           {
             "name": "selected_costume",
@@ -11221,6 +12445,86 @@
         ],
         "next_mtn": "carrier_switch_017",
         "command": "stop_mtn 7"
+      },
+      {
+        "name": "random_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "next_mtn": "carrier_switch_018",
+        "command": "stop_mtn 7"
+      },
+      {
+        "name": "random_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "next_mtn": "carrier_switch_019",
+        "command": "stop_mtn 7"
       }
     ],
     "restore_costume": [
@@ -11473,6 +12777,34 @@
             "name": "selected_costume",
             "type": 1,
             "code": "equal 18"
+          }
+        ]
+      },
+      {
+        "name": "restore_019",
+        "command": "add_submodel 001_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          }
+        ]
+      },
+      {
+        "name": "restore_020",
+        "command": "add_submodel 001_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "motion_duration": 1,
+        "priority": 9,
+        "interruptable": true,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
           }
         ]
       }
@@ -11801,6 +13133,34 @@
             "code": "equal 18"
           }
         ]
+      },
+      {
+        "name": "voice_19_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; start_mtn garupa_l2d_carrier_tomorin_costume_019 ui_prepare_voice_caption#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          }
+        ]
+      },
+      {
+        "name": "voice_20_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; start_mtn garupa_l2d_carrier_tomorin_costume_020 ui_prepare_voice_caption#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          }
+        ]
       }
     ],
     "carrier_restore_safe": [
@@ -11818,7 +13178,7 @@
           {
             "name": "selected_costume",
             "type": 1,
-            "code": "lower_equal 18"
+            "code": "lower_equal 20"
           }
         ],
         "next_mtn": "restore_costume",
@@ -11853,7 +13213,7 @@
           {
             "name": "selected_costume",
             "type": 1,
-            "code": "greater 18"
+            "code": "greater 20"
           },
           {
             "name": "selected_costume",
@@ -12765,6 +14125,106 @@
           }
         ],
         "post_command": "start_mtn web_sync_frontend#9"
+      },
+      {
+        "name": "finish_19_1_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ui_captions_on#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "post_command": "start_mtn web_sync_frontend#9"
+      },
+      {
+        "name": "finish_19_1_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ui_captions_on#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "post_command": "start_mtn web_sync_frontend#9"
+      },
+      {
+        "name": "finish_20_1_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ui_captions_on#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "post_command": "start_mtn web_sync_frontend#9"
+      },
+      {
+        "name": "finish_20_1_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ui_captions_on#6",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "post_command": "start_mtn web_sync_frontend#9"
       }
     ],
     "web_sync_frontend#9": [
@@ -13496,6 +14956,86 @@
             "code": "equal 1"
           }
         ]
+      },
+      {
+        "name": "19_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_action_0#9",
+        "next_mtn": "ws_sync_page_loop_voice#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "19_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_action_1#9",
+        "next_mtn": "ws_sync_page_loop_voice#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
+      },
+      {
+        "name": "20_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_action_0#9",
+        "next_mtn": "ws_sync_page_loop_voice#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "20_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_action_1#9",
+        "next_mtn": "ws_sync_page_loop_voice#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
       }
     ],
     "ws_set_page_loop_action_0#9": [
@@ -14038,6 +15578,66 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_action_0#9",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_action_0#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_action_0#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_action_1#9": [
@@ -14580,6 +16180,66 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_action_1#9",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_action_1#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_action_1#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_sync_page_loop_voice#9": [
@@ -15302,6 +16962,86 @@
             "code": "equal 1"
           }
         ]
+      },
+      {
+        "name": "19_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_voice_0#9",
+        "next_mtn": "ws_sync_page_loop_costume#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "19_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_voice_1#9",
+        "next_mtn": "ws_sync_page_loop_costume#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
+      },
+      {
+        "name": "20_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_voice_0#9",
+        "next_mtn": "ws_sync_page_loop_costume#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "20_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_voice_1#9",
+        "next_mtn": "ws_sync_page_loop_costume#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
       }
     ],
     "ws_set_page_loop_voice_0#9": [
@@ -15844,6 +17584,66 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_voice_0#9",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_voice_0#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_voice_0#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_voice_1#9": [
@@ -16386,6 +18186,66 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_voice_1#9",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_voice_1#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_voice_1#9",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_sync_page_loop_costume#9": [
@@ -17108,6 +18968,86 @@
             "code": "equal 1"
           }
         ]
+      },
+      {
+        "name": "19_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_costume_0#9",
+        "next_mtn": "ws_after_sync#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "19_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_costume_1#9",
+        "next_mtn": "ws_after_sync#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
+      },
+      {
+        "name": "20_0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_costume_0#9",
+        "next_mtn": "ws_after_sync#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ]
+      },
+      {
+        "name": "20_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_costume_1#9",
+        "next_mtn": "ws_after_sync#9",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ]
       }
     ],
     "ws_set_page_loop_costume_0#9": [
@@ -17560,6 +19500,56 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_costume_0#9; stop_mtn 7",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_costume_0#9; stop_mtn 7",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_costume_0#9; stop_mtn 7",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_costume_1#9": [
@@ -18012,6 +20002,56 @@
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
         "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_refresh_menu#9; start_mtn ws_tick#8"
+      },
+      {
+        "name": "costume_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
+        "post_command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_refresh_menu#9; start_mtn ws_tick#8"
       }
     ],
     "ws_after_sync#9": [
@@ -19411,6 +21451,116 @@
             "code": "equal 1"
           }
         ]
+      },
+      {
+        "name": "start_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_voice_gate#8",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_action_run"
+      },
+      {
+        "name": "start_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_voice_gate#8",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_action_run"
       }
     ],
     "ws_action_finished_1#9": [
@@ -22305,6 +24455,116 @@
             "code": "equal 1"
           }
         ]
+      },
+      {
+        "name": "start_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_tick#8",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_voice_run#6"
+      },
+      {
+        "name": "start_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_tick#8",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_voice_run#6"
       }
     ],
     "ws_voice_finished_1#9": [
@@ -24611,6 +26871,56 @@
         ],
         "next_mtn": "carrier_switch_017",
         "command": ""
+      },
+      {
+        "name": "random_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "next_mtn": "carrier_switch_018",
+        "command": ""
+      },
+      {
+        "name": "random_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "quiet_costume_switch",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "next_mtn": "carrier_switch_019",
+        "command": ""
       }
     ],
     "ws_reset#9": [
@@ -25012,6 +27322,44 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_tomorin_costume_018 web_reset#6"
+      },
+      {
+        "name": "reset_19",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 web_reset#6"
+      },
+      {
+        "name": "reset_20",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 web_reset#6"
       }
     ],
     "ws_open_menu_1#9": [
@@ -25428,6 +27776,34 @@
           }
         ],
         "command": "remove_submodel 018_menu.model.json; add_submodel 018_hitareas.model.json 2"
+      },
+      {
+        "name": "019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          }
+        ],
+        "command": "remove_submodel 019_menu.model.json; add_submodel 019_hitareas.model.json 2"
+      },
+      {
+        "name": "020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          }
+        ],
+        "command": "remove_submodel 020_menu.model.json; add_submodel 020_hitareas.model.json 2"
       }
     ],
     "ws_hide_text#5": [
@@ -25437,6 +27813,1724 @@
         "interruptable": true,
         "motion_duration": 1,
         "command": "hide_text"
+      }
+    ],
+    "carrier_switch_018": [
+      {
+        "name": "from_002",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 002_costume.model.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 2"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_003",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 3"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_004",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 004_costume.model.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 4"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_005",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 005_costume.model.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 5"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_006",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 006_costume.model.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 6"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_007",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 007_costume.model.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 7"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_008",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 008_costume.model.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 8"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_009",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 009_costume.model.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 9"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_010",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 010_costume.model.json; remove_submodel 010_hitareas.model.json; remove_submodel 010_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 10"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_011",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 011_costume.model.json; remove_submodel 011_hitareas.model.json; remove_submodel 011_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 11"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_012",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 012_costume.model.json; remove_submodel 012_hitareas.model.json; remove_submodel 012_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 12"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_013",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 013_costume.model.json; remove_submodel 013_hitareas.model.json; remove_submodel 013_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 13"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_014",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 014_costume.model.json; remove_submodel 014_hitareas.model.json; remove_submodel 014_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 14"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_015",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 015_costume.model.json; remove_submodel 015_hitareas.model.json; remove_submodel 015_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 15"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_016",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 016_costume.model.json; remove_submodel 016_hitareas.model.json; remove_submodel 016_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 16"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_017",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 017_costume.model.json; remove_submodel 017_hitareas.model.json; remove_submodel 017_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 17"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_018",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 018_costume.model.json; remove_submodel 018_hitareas.model.json; remove_submodel 018_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_001",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 001_costume.model.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_020",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 020_costume.model.json; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 19"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_action_finished_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_action_ready_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_manual_action_started_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_show_page_loop_action_0#9"
+      }
+    ],
+    "ws_manual_action_finished_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_voice_finished_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_voice_ready_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_manual_voice_started_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_show_page_loop_voice_0#9"
+      }
+    ],
+    "ws_manual_voice_finished_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_open_menu_19#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_019 ws_menu_mark_open#6; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 019_menu.model.json 2"
+      }
+    ],
+    "carrier_switch_019": [
+      {
+        "name": "from_002",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 002_costume.model.json; remove_submodel 002_hitareas.model.json; remove_submodel 002_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 2"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_003",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 003_costume.model.json; remove_submodel 003_hitareas.model.json; remove_submodel 003_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 3"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_004",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 004_costume.model.json; remove_submodel 004_hitareas.model.json; remove_submodel 004_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 4"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_005",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 005_costume.model.json; remove_submodel 005_hitareas.model.json; remove_submodel 005_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 5"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_006",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 006_costume.model.json; remove_submodel 006_hitareas.model.json; remove_submodel 006_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 6"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_007",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 007_costume.model.json; remove_submodel 007_hitareas.model.json; remove_submodel 007_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 7"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_008",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 008_costume.model.json; remove_submodel 008_hitareas.model.json; remove_submodel 008_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 8"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_009",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 009_costume.model.json; remove_submodel 009_hitareas.model.json; remove_submodel 009_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 9"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_010",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 010_costume.model.json; remove_submodel 010_hitareas.model.json; remove_submodel 010_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 10"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_011",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 011_costume.model.json; remove_submodel 011_hitareas.model.json; remove_submodel 011_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 11"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_012",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 012_costume.model.json; remove_submodel 012_hitareas.model.json; remove_submodel 012_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 12"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_013",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 013_costume.model.json; remove_submodel 013_hitareas.model.json; remove_submodel 013_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 13"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_014",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 014_costume.model.json; remove_submodel 014_hitareas.model.json; remove_submodel 014_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 14"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_015",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 015_costume.model.json; remove_submodel 015_hitareas.model.json; remove_submodel 015_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 15"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_016",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 016_costume.model.json; remove_submodel 016_hitareas.model.json; remove_submodel 016_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 16"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_017",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 017_costume.model.json; remove_submodel 017_hitareas.model.json; remove_submodel 017_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 17"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_018",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 018_costume.model.json; remove_submodel 018_hitareas.model.json; remove_submodel 018_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 18"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_019",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 019_costume.model.json; remove_submodel 019_hitareas.model.json; remove_submodel 019_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 19"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      },
+      {
+        "name": "from_001",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "hide_text; remove_submodel 001_costume.model.json; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "not_equal 20"
+          },
+          {
+            "name": "selected_costume",
+            "type": 2,
+            "code": "assign 20"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_action_finished_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_action_ready_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_manual_action_started_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_action",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_show_page_loop_action_0#9"
+      }
+    ],
+    "ws_manual_action_finished_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_voice_finished_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_voice_ready_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_manual_voice_started_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_show_page_loop_voice_0#9"
+      }
+    ],
+    "ws_manual_voice_finished_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 20"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_open_menu_20#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_tomorin_costume_020 ws_menu_mark_open#6; remove_submodel 020_hitareas.model.json; remove_submodel 020_menu.model.json; add_submodel 020_menu.model.json 2"
       }
     ]
   },

@@ -9,13 +9,13 @@
   "voiceCatalog": "workshop/characters/MyGO!!!!!/要乐奈/resources.json",
   "metadata": "workshop/characters/MyGO!!!!!/要乐奈/metadata.json",
   "preview": "workshop/characters/MyGO!!!!!/要乐奈/cover.png",
-  "coverCostume": 1,
-  "coverSha256": "a2b3b3a42a15ed3ec62406d557261f5fda873cc1f0f5b3e6f963380aaae3538a",
+  "coverCostume": 17,
+  "coverSha256": "0e0882527521706de8d354095a1292e2d7157b75771b6c8fcb4e02c30bd5b5d5",
   "counts": {
-    "costumes": 16,
+    "costumes": 17,
     "voices": 30,
-    "actions": 506,
-    "expressions": 286
+    "actions": 1169,
+    "expressions": 518
   },
   "release": {
     "state": "published",

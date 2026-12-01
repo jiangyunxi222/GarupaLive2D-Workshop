@@ -9,13 +9,13 @@
   "voiceCatalog": "workshop/characters/MyGO!!!!!/椎名立希/resources.json",
   "metadata": "workshop/characters/MyGO!!!!!/椎名立希/metadata.json",
   "preview": "workshop/characters/MyGO!!!!!/椎名立希/cover.png",
-  "coverCostume": 1,
-  "coverSha256": "b63c8f9219c775bc356033af0b80a3d8b7a371a88d1fe348c9bc3495abfd5590",
+  "coverCostume": 20,
+  "coverSha256": "0ab51808729a1fd0e9086614d19e837707591239b5c2429195e94bb2d63cfe2b",
   "counts": {
-    "costumes": 18,
+    "costumes": 20,
     "voices": 30,
-    "actions": 764,
-    "expressions": 540
+    "actions": 2090,
+    "expressions": 1004
   },
   "release": {
     "state": "published",

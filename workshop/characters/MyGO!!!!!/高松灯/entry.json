@@ -9,13 +9,13 @@
   "voiceCatalog": "workshop/characters/MyGO!!!!!/高松灯/resources.json",
   "metadata": "workshop/characters/MyGO!!!!!/高松灯/metadata.json",
   "preview": "workshop/characters/MyGO!!!!!/高松灯/cover.png",
-  "coverCostume": 1,
-  "coverSha256": "19b409ca93fb77fb9daba5783b51da58d3811847866df4a8e4bfd237756ea562",
+  "coverCostume": 20,
+  "coverSha256": "0c9387cfa32cd033143887490de8daf54251e74b8903021e7120ed5cbdf5b20b",
   "counts": {
-    "costumes": 18,
+    "costumes": 20,
     "voices": 30,
-    "actions": 773,
-    "expressions": 529
+    "actions": 2099,
+    "expressions": 993
   },
   "release": {
     "state": "published",
