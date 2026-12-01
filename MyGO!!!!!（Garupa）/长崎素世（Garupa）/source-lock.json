@@ -653,7 +653,10 @@
         "id": "PARAM_IMPORT",
         "value": 19,
         "files": 58
-      }
+      },
+      "viewerexFollowup": [
+        "hitAreas"
+      ]
     }
   ],
   "assets": {

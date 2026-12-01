@@ -125,7 +125,10 @@
         "id": "PARAM_IMPORT",
         "value": 22,
         "files": 650
-      }
+      },
+      "viewerexFollowup": [
+        "costumeRestore"
+      ]
     },
     {
       "file": "020_costume.model.json",
@@ -140,7 +143,10 @@
         "id": "PARAM_IMPORT",
         "value": 22,
         "files": 650
-      }
+      },
+      "viewerexFollowup": [
+        "costumeRestore"
+      ]
     }
   ],
   "assets": {

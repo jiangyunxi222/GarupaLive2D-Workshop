@@ -12782,7 +12782,7 @@
       },
       {
         "name": "restore_019",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
+        "command": "add_submodel 019_costume.model.json 1; add_submodel 019_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
@@ -12796,7 +12796,7 @@
       },
       {
         "name": "restore_020",
-        "command": "add_submodel 001_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
+        "command": "add_submodel 020_costume.model.json 1; add_submodel 020_hitareas.model.json 2",
         "motion_duration": 1,
         "priority": 9,
         "interruptable": true,
