@@ -18468,6 +18468,1170 @@
       },
       "cubism3": false,
       "modelId": "garupa_l2d_carrier_rana_costume_017"
+    },
+    {
+      "id": 18,
+      "name": "社区衣装 · 长发",
+      "file": "018_costume.model.json",
+      "flag": "heart_fav_dee403daf831f767",
+      "actions": [
+        {
+          "id": 0,
+          "name": "rana/angry01",
+          "flag": "heart_fav_8f5b38434b263d26",
+          "group": "ui_motion_body",
+          "motion": "motion_000",
+          "file": "assets/motions/community_8f5a2687fa7eb78a3eabd767.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 1,
+          "name": "rana/angry02",
+          "flag": "heart_fav_e1c181d9d201c9e4",
+          "group": "ui_motion_body",
+          "motion": "motion_001",
+          "file": "assets/motions/community_88677f8d2d949a021865fd2b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 2,
+          "name": "rana/angry03",
+          "flag": "heart_fav_4f89eee5f6e99e8d",
+          "group": "ui_motion_body",
+          "motion": "motion_002",
+          "file": "assets/motions/community_e3eba0bc256126ceec91b132.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 3,
+          "name": "rana/bye01",
+          "flag": "heart_fav_4055ddbcffdf3b28",
+          "group": "ui_motion_body",
+          "motion": "motion_003",
+          "file": "assets/motions/community_29b737b15d20d7c18e517c2d.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 4,
+          "name": "rana/cry01",
+          "flag": "heart_fav_26ff55281d768d81",
+          "group": "ui_motion_body",
+          "motion": "motion_004",
+          "file": "assets/motions/community_48ab1bc76e465c0afce295df.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 5,
+          "name": "rana/gacha_b2024_01",
+          "flag": "heart_fav_eb409d405ab5bb60",
+          "group": "ui_motion_body",
+          "motion": "motion_005",
+          "file": "assets/motions/community_9909d0d6a9437d5f50a9a14f.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 6,
+          "name": "rana/gacha_c_a_01",
+          "flag": "heart_fav_949fee9668a6ce7f",
+          "group": "ui_motion_body",
+          "motion": "motion_006",
+          "file": "assets/motions/community_59e4da842d3ad1e253977b26.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 7,
+          "name": "rana/gacha_df3_01",
+          "flag": "heart_fav_b693630137f62b65",
+          "group": "ui_motion_body",
+          "motion": "motion_007",
+          "file": "assets/motions/community_231fa349b0580ec9c6f78b0b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 8,
+          "name": "rana/gacha_e240_01",
+          "flag": "heart_fav_cee26d8600a28757",
+          "group": "ui_motion_body",
+          "motion": "motion_008",
+          "file": "assets/motions/community_e207a26c33d3a42aeda8cafb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 9,
+          "name": "rana/gacha_e286_01",
+          "flag": "heart_fav_ddb6f350bb13709a",
+          "group": "ui_motion_body",
+          "motion": "motion_009",
+          "file": "assets/motions/community_841d79cded52163796bc8271.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 10,
+          "name": "rana/kime01",
+          "flag": "heart_fav_0953121c72268d3f",
+          "group": "ui_motion_body",
+          "motion": "motion_010",
+          "file": "assets/motions/community_9d7b1b9ac2978a085d684ffb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 11,
+          "name": "rana/nf01",
+          "flag": "heart_fav_0d209e28934ccd7e",
+          "group": "ui_motion_body",
+          "motion": "motion_011",
+          "file": "assets/motions/community_5acb5cdae7a35bd16d875575.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 12,
+          "name": "rana/nf01_ingameV2",
+          "flag": "heart_fav_a871b44cc240acc3",
+          "group": "ui_motion_body",
+          "motion": "motion_012",
+          "file": "assets/motions/community_f1ebcff982a6d742dc3e4257.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 13,
+          "name": "rana/nf02",
+          "flag": "heart_fav_4b3d35dea7e9f875",
+          "group": "ui_motion_body",
+          "motion": "motion_013",
+          "file": "assets/motions/community_b5833cb1a8af5cfac8ea90c2.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 14,
+          "name": "rana/nf03",
+          "flag": "heart_fav_5fa79711b23fc53b",
+          "group": "ui_motion_body",
+          "motion": "motion_014",
+          "file": "assets/motions/community_1fd510049bd845e2d2734741.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 15,
+          "name": "rana/nf04",
+          "flag": "heart_fav_5e395fb2dae0c21e",
+          "group": "ui_motion_body",
+          "motion": "motion_015",
+          "file": "assets/motions/community_f2f29cabf4db0e55d89b1cdb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 16,
+          "name": "rana/nf05",
+          "flag": "heart_fav_2fee2be166f1ae86",
+          "group": "ui_motion_body",
+          "motion": "motion_016",
+          "file": "assets/motions/community_8566f8dadc82e5ad6680242c.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 17,
+          "name": "rana/nf_left01",
+          "flag": "heart_fav_38629acb6c8cf794",
+          "group": "ui_motion_body",
+          "motion": "motion_017",
+          "file": "assets/motions/community_588536682471d90161093d97.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 18,
+          "name": "rana/nf_right01",
+          "flag": "heart_fav_265c6332449bb9a1",
+          "group": "ui_motion_body",
+          "motion": "motion_018",
+          "file": "assets/motions/community_ba2c7116744030ece6a699c8.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 19,
+          "name": "rana/niya01",
+          "flag": "heart_fav_cb23cc0d28edfa01",
+          "group": "ui_motion_body",
+          "motion": "motion_019",
+          "file": "assets/motions/community_b8d45866d1b77f327af1d972.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 20,
+          "name": "rana/nnf01",
+          "flag": "heart_fav_08ab4d8add93b39a",
+          "group": "ui_motion_body",
+          "motion": "motion_020",
+          "file": "assets/motions/community_ba1df3c227d9667065dfdc69.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 21,
+          "name": "rana/nnf04",
+          "flag": "heart_fav_aff0dcd44371f13f",
+          "group": "ui_motion_body",
+          "motion": "motion_021",
+          "file": "assets/motions/community_b051314715e7f828de8f19ee.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 22,
+          "name": "rana/nnf05",
+          "flag": "heart_fav_2235641f9c7749ff",
+          "group": "ui_motion_body",
+          "motion": "motion_022",
+          "file": "assets/motions/community_b2d34857d16c003fd93fd731.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 23,
+          "name": "rana/sad01",
+          "flag": "heart_fav_c208e7c16905421f",
+          "group": "ui_motion_body",
+          "motion": "motion_023",
+          "file": "assets/motions/community_a9565c417c22dcb411bb8167.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 24,
+          "name": "rana/serious01",
+          "flag": "heart_fav_0b31a62cb9cd9236",
+          "group": "ui_motion_body",
+          "motion": "motion_024",
+          "file": "assets/motions/community_60e734a1ee094fae3ba253ee.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 25,
+          "name": "rana/serious02",
+          "flag": "heart_fav_1e8f2ff5adcc686d",
+          "group": "ui_motion_body",
+          "motion": "motion_025",
+          "file": "assets/motions/community_5d0eff87f3fc12761c3d7181.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 26,
+          "name": "rana/shame01",
+          "flag": "heart_fav_255fb5fd6517520b",
+          "group": "ui_motion_body",
+          "motion": "motion_026",
+          "file": "assets/motions/community_7522a3bbacbad3583b041682.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 27,
+          "name": "rana/sigh01",
+          "flag": "heart_fav_3f971047e5a34125",
+          "group": "ui_motion_body",
+          "motion": "motion_027",
+          "file": "assets/motions/community_c3e53bfeaf6a96724beb8e1c.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 28,
+          "name": "rana/smile01",
+          "flag": "heart_fav_6e45daa641470fb7",
+          "group": "ui_motion_body",
+          "motion": "motion_028",
+          "file": "assets/motions/community_028a11a4ffaa175a2d3b2495.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 29,
+          "name": "rana/smile01_ingameV2",
+          "flag": "heart_fav_fcdc4e2a33187917",
+          "group": "ui_motion_body",
+          "motion": "motion_029",
+          "file": "assets/motions/community_14e8879acb21085663f2dafd.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 30,
+          "name": "rana/smile02",
+          "flag": "heart_fav_7ee1f21fba540279",
+          "group": "ui_motion_body",
+          "motion": "motion_030",
+          "file": "assets/motions/community_5788a26614e1147a13997be2.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 31,
+          "name": "rana/smile04",
+          "flag": "heart_fav_331810feb38fe9ba",
+          "group": "ui_motion_body",
+          "motion": "motion_031",
+          "file": "assets/motions/community_c449aff07d41021656a7a21b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 32,
+          "name": "rana/surprised01",
+          "flag": "heart_fav_fa95096933251fe2",
+          "group": "ui_motion_body",
+          "motion": "motion_032",
+          "file": "assets/motions/community_5112e7567e5ef5c9e144f3d6.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 33,
+          "name": "rana/thinking01",
+          "flag": "heart_fav_b95c61545223abb3",
+          "group": "ui_motion_body",
+          "motion": "motion_033",
+          "file": "assets/motions/community_3a2d496a483deb80d5e2b13b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        }
+      ],
+      "expressions": [
+        {
+          "id": 0,
+          "name": "rana/angry01",
+          "group": "ui_expression#3",
+          "motion": "exp_000",
+          "file": "assets/expressions/community_95fa0f205dafb969e33ea017.json",
+          "flag": "heart_fav_7678d6a8a7146d74"
+        },
+        {
+          "id": 1,
+          "name": "rana/angry02",
+          "group": "ui_expression#3",
+          "motion": "exp_001",
+          "file": "assets/expressions/community_0b6e8814a827cc05e5616ae9.json",
+          "flag": "heart_fav_dd171e8ab65d5c27"
+        },
+        {
+          "id": 2,
+          "name": "rana/angry03",
+          "group": "ui_expression#3",
+          "motion": "exp_002",
+          "file": "assets/expressions/community_99c44f6aa89ce21bbc6e5e20.json",
+          "flag": "heart_fav_81bc484977cb996d"
+        },
+        {
+          "id": 3,
+          "name": "rana/bye01",
+          "group": "ui_expression#3",
+          "motion": "exp_003",
+          "file": "assets/expressions/community_51f40f644b9f6ef54b7eef54.json",
+          "flag": "heart_fav_57ddcc8f883a3452"
+        },
+        {
+          "id": 4,
+          "name": "rana/cry01",
+          "group": "ui_expression#3",
+          "motion": "exp_004",
+          "file": "assets/expressions/community_0577bcb44d96f2c26fb9c7e0.json",
+          "flag": "heart_fav_23bc935bcd75395a"
+        },
+        {
+          "id": 5,
+          "name": "rana/default",
+          "group": "ui_expression#3",
+          "motion": "exp_005",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_eb97d8e25c58d18b"
+        },
+        {
+          "id": 6,
+          "name": "rana/idle01",
+          "group": "ui_expression#3",
+          "motion": "exp_006",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_eb97d8e25c58d18b"
+        },
+        {
+          "id": 7,
+          "name": "rana/kime01",
+          "group": "ui_expression#3",
+          "motion": "exp_007",
+          "file": "assets/expressions/community_463aa33dd839c841dbaa9014.json",
+          "flag": "heart_fav_29a9ade481df9353"
+        },
+        {
+          "id": 8,
+          "name": "rana/niya01",
+          "group": "ui_expression#3",
+          "motion": "exp_008",
+          "file": "assets/expressions/community_a450a1340b17451f68c44610.json",
+          "flag": "heart_fav_0e2006540f2ab6f8"
+        },
+        {
+          "id": 9,
+          "name": "rana/sad01",
+          "group": "ui_expression#3",
+          "motion": "exp_009",
+          "file": "assets/expressions/community_19d3dadb904a522cf42096db.json",
+          "flag": "heart_fav_03ceca667702468d"
+        },
+        {
+          "id": 10,
+          "name": "rana/serious01",
+          "group": "ui_expression#3",
+          "motion": "exp_010",
+          "file": "assets/expressions/community_09520c5395fc99c8b834eb84.json",
+          "flag": "heart_fav_06937373e8744d0a"
+        },
+        {
+          "id": 11,
+          "name": "rana/serious02",
+          "group": "ui_expression#3",
+          "motion": "exp_011",
+          "file": "assets/expressions/community_aa9a899b0f3fb48d2eddb8fe.json",
+          "flag": "heart_fav_cad211b4b42d44ed"
+        },
+        {
+          "id": 12,
+          "name": "rana/shame01",
+          "group": "ui_expression#3",
+          "motion": "exp_012",
+          "file": "assets/expressions/community_2932f2e2251aef95a2acf20d.json",
+          "flag": "heart_fav_b415c3fd0d8b22cb"
+        },
+        {
+          "id": 13,
+          "name": "rana/sigh01",
+          "group": "ui_expression#3",
+          "motion": "exp_013",
+          "file": "assets/expressions/community_d6bdcc125aada47c4873343c.json",
+          "flag": "heart_fav_860d863e6d61549a"
+        },
+        {
+          "id": 14,
+          "name": "rana/smile01",
+          "group": "ui_expression#3",
+          "motion": "exp_014",
+          "file": "assets/expressions/community_a4018a88f86df05d955a59c4.json",
+          "flag": "heart_fav_89fb54d5ab8a7850"
+        },
+        {
+          "id": 15,
+          "name": "rana/smile02",
+          "group": "ui_expression#3",
+          "motion": "exp_015",
+          "file": "assets/expressions/community_d618ebb45891894f690f9924.json",
+          "flag": "heart_fav_a087cecf5e850d20"
+        },
+        {
+          "id": 16,
+          "name": "rana/smile04",
+          "group": "ui_expression#3",
+          "motion": "exp_016",
+          "file": "assets/expressions/community_5b8af76aaf0a688108d13663.json",
+          "flag": "heart_fav_d646a85134411445"
+        },
+        {
+          "id": 17,
+          "name": "rana/surprised01",
+          "group": "ui_expression#3",
+          "motion": "exp_017",
+          "file": "assets/expressions/community_b8a92898c542579f4e1f1c92.json",
+          "flag": "heart_fav_d079a683ce7f004d"
+        },
+        {
+          "id": 18,
+          "name": "rana/thinking01",
+          "group": "ui_expression#3",
+          "motion": "exp_018",
+          "file": "assets/expressions/community_8e6bc2789842345a531b0326.json",
+          "flag": "heart_fav_5d8f25175a664577"
+        }
+      ],
+      "hitRegions": {
+        "expression": [
+          689.763289750739,
+          67.22982341667208,
+          1329.657307877155,
+          466.8364220409002
+        ],
+        "voice": [
+          781.1767209116556,
+          466.8364220409002,
+          1238.2438767162384,
+          897.181989790069
+        ],
+        "body": [
+          735.4700053311974,
+          897.181989790069,
+          1283.9505922966966,
+          1429.6435766256577
+        ],
+        "left": [
+          1283.9505922966966,
+          897.181989790069,
+          1832.431179262196,
+          1943.0886782171183
+        ],
+        "right": [
+          186.98941836569782,
+          897.181989790069,
+          735.4700053311974,
+          1943.0886782171183
+        ],
+        "wardrobe": [
+          735.4700053311974,
+          1429.6435766256577,
+          1283.9505922966966,
+          1943.0886782171183
+        ],
+        "menu": [
+          621.2032163800516,
+          1943.0886782171183,
+          1398.2173812478425,
+          2848.012864802791
+        ]
+      },
+      "cubism3": false,
+      "modelId": "garupa_l2d_carrier_rana_costume_018"
+    },
+    {
+      "id": 19,
+      "name": "社区衣装 · 长发·白袖",
+      "file": "019_costume.model.json",
+      "flag": "heart_fav_bd26849fe6502fde",
+      "actions": [
+        {
+          "id": 0,
+          "name": "rana/angry01",
+          "flag": "heart_fav_b105a9202c73052b",
+          "group": "ui_motion_body",
+          "motion": "motion_000",
+          "file": "assets/motions/community_8f5a2687fa7eb78a3eabd767.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 1,
+          "name": "rana/angry02",
+          "flag": "heart_fav_827f6abe9d5c59b4",
+          "group": "ui_motion_body",
+          "motion": "motion_001",
+          "file": "assets/motions/community_88677f8d2d949a021865fd2b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 2,
+          "name": "rana/angry03",
+          "flag": "heart_fav_0ffe6894f071fc9d",
+          "group": "ui_motion_body",
+          "motion": "motion_002",
+          "file": "assets/motions/community_e3eba0bc256126ceec91b132.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 3,
+          "name": "rana/bye01",
+          "flag": "heart_fav_c2411a59a21a3ded",
+          "group": "ui_motion_body",
+          "motion": "motion_003",
+          "file": "assets/motions/community_29b737b15d20d7c18e517c2d.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 4,
+          "name": "rana/cry01",
+          "flag": "heart_fav_44441a5f1c0343ff",
+          "group": "ui_motion_body",
+          "motion": "motion_004",
+          "file": "assets/motions/community_48ab1bc76e465c0afce295df.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 5,
+          "name": "rana/gacha_b2024_01",
+          "flag": "heart_fav_c16e0011281098f4",
+          "group": "ui_motion_body",
+          "motion": "motion_005",
+          "file": "assets/motions/community_9909d0d6a9437d5f50a9a14f.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 6,
+          "name": "rana/gacha_c_a_01",
+          "flag": "heart_fav_4384d890c848757b",
+          "group": "ui_motion_body",
+          "motion": "motion_006",
+          "file": "assets/motions/community_59e4da842d3ad1e253977b26.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 7,
+          "name": "rana/gacha_df3_01",
+          "flag": "heart_fav_27d6b6be7ae34258",
+          "group": "ui_motion_body",
+          "motion": "motion_007",
+          "file": "assets/motions/community_231fa349b0580ec9c6f78b0b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 8,
+          "name": "rana/gacha_e240_01",
+          "flag": "heart_fav_e4dd93a5452e7c69",
+          "group": "ui_motion_body",
+          "motion": "motion_008",
+          "file": "assets/motions/community_e207a26c33d3a42aeda8cafb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 9,
+          "name": "rana/gacha_e286_01",
+          "flag": "heart_fav_9d763f2da4ad349f",
+          "group": "ui_motion_body",
+          "motion": "motion_009",
+          "file": "assets/motions/community_841d79cded52163796bc8271.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 10,
+          "name": "rana/kime01",
+          "flag": "heart_fav_668f56e347a6ea7e",
+          "group": "ui_motion_body",
+          "motion": "motion_010",
+          "file": "assets/motions/community_9d7b1b9ac2978a085d684ffb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 11,
+          "name": "rana/nf01",
+          "flag": "heart_fav_6a0c92188078b0f0",
+          "group": "ui_motion_body",
+          "motion": "motion_011",
+          "file": "assets/motions/community_5acb5cdae7a35bd16d875575.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 12,
+          "name": "rana/nf01_ingameV2",
+          "flag": "heart_fav_d386e68fc14667e8",
+          "group": "ui_motion_body",
+          "motion": "motion_012",
+          "file": "assets/motions/community_f1ebcff982a6d742dc3e4257.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 13,
+          "name": "rana/nf02",
+          "flag": "heart_fav_2b9cb2bf89436b5c",
+          "group": "ui_motion_body",
+          "motion": "motion_013",
+          "file": "assets/motions/community_b5833cb1a8af5cfac8ea90c2.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 14,
+          "name": "rana/nf03",
+          "flag": "heart_fav_8534281413e3e973",
+          "group": "ui_motion_body",
+          "motion": "motion_014",
+          "file": "assets/motions/community_1fd510049bd845e2d2734741.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 15,
+          "name": "rana/nf04",
+          "flag": "heart_fav_90ec7c335fe96cb0",
+          "group": "ui_motion_body",
+          "motion": "motion_015",
+          "file": "assets/motions/community_f2f29cabf4db0e55d89b1cdb.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 16,
+          "name": "rana/nf05",
+          "flag": "heart_fav_e790cb59edea2b93",
+          "group": "ui_motion_body",
+          "motion": "motion_016",
+          "file": "assets/motions/community_8566f8dadc82e5ad6680242c.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 17,
+          "name": "rana/nf_left01",
+          "flag": "heart_fav_4afc5068a1577e43",
+          "group": "ui_motion_body",
+          "motion": "motion_017",
+          "file": "assets/motions/community_588536682471d90161093d97.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 18,
+          "name": "rana/nf_right01",
+          "flag": "heart_fav_0c134bdb356f8781",
+          "group": "ui_motion_body",
+          "motion": "motion_018",
+          "file": "assets/motions/community_ba2c7116744030ece6a699c8.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 19,
+          "name": "rana/niya01",
+          "flag": "heart_fav_c2822c08af1b536d",
+          "group": "ui_motion_body",
+          "motion": "motion_019",
+          "file": "assets/motions/community_b8d45866d1b77f327af1d972.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 20,
+          "name": "rana/nnf01",
+          "flag": "heart_fav_90e07706e9e4fc8b",
+          "group": "ui_motion_body",
+          "motion": "motion_020",
+          "file": "assets/motions/community_ba1df3c227d9667065dfdc69.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 21,
+          "name": "rana/nnf04",
+          "flag": "heart_fav_b4d624ea7f9b7958",
+          "group": "ui_motion_body",
+          "motion": "motion_021",
+          "file": "assets/motions/community_b051314715e7f828de8f19ee.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 22,
+          "name": "rana/nnf05",
+          "flag": "heart_fav_69e7b69de4380e1d",
+          "group": "ui_motion_body",
+          "motion": "motion_022",
+          "file": "assets/motions/community_b2d34857d16c003fd93fd731.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 23,
+          "name": "rana/sad01",
+          "flag": "heart_fav_d98792e5514e2e80",
+          "group": "ui_motion_body",
+          "motion": "motion_023",
+          "file": "assets/motions/community_a9565c417c22dcb411bb8167.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 24,
+          "name": "rana/serious01",
+          "flag": "heart_fav_0f010aa9bf4c7707",
+          "group": "ui_motion_body",
+          "motion": "motion_024",
+          "file": "assets/motions/community_60e734a1ee094fae3ba253ee.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 25,
+          "name": "rana/serious02",
+          "flag": "heart_fav_b90039ad7af67ffb",
+          "group": "ui_motion_body",
+          "motion": "motion_025",
+          "file": "assets/motions/community_5d0eff87f3fc12761c3d7181.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 26,
+          "name": "rana/shame01",
+          "flag": "heart_fav_cf220f6a86fe7228",
+          "group": "ui_motion_body",
+          "motion": "motion_026",
+          "file": "assets/motions/community_7522a3bbacbad3583b041682.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 27,
+          "name": "rana/sigh01",
+          "flag": "heart_fav_c6ca4ae646aef6f5",
+          "group": "ui_motion_body",
+          "motion": "motion_027",
+          "file": "assets/motions/community_c3e53bfeaf6a96724beb8e1c.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 28,
+          "name": "rana/smile01",
+          "flag": "heart_fav_2ddae965718fec95",
+          "group": "ui_motion_body",
+          "motion": "motion_028",
+          "file": "assets/motions/community_028a11a4ffaa175a2d3b2495.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 29,
+          "name": "rana/smile01_ingameV2",
+          "flag": "heart_fav_01fb443fa41eaec1",
+          "group": "ui_motion_body",
+          "motion": "motion_029",
+          "file": "assets/motions/community_14e8879acb21085663f2dafd.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 30,
+          "name": "rana/smile02",
+          "flag": "heart_fav_1b899b468c81cc20",
+          "group": "ui_motion_body",
+          "motion": "motion_030",
+          "file": "assets/motions/community_5788a26614e1147a13997be2.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 31,
+          "name": "rana/smile04",
+          "flag": "heart_fav_d123d3e804b6d5c3",
+          "group": "ui_motion_body",
+          "motion": "motion_031",
+          "file": "assets/motions/community_c449aff07d41021656a7a21b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 32,
+          "name": "rana/surprised01",
+          "flag": "heart_fav_9b82cbc6028a94cb",
+          "group": "ui_motion_body",
+          "motion": "motion_032",
+          "file": "assets/motions/community_5112e7567e5ef5c9e144f3d6.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        },
+        {
+          "id": 33,
+          "name": "rana/thinking01",
+          "flag": "heart_fav_5e59b8f1b685ef0b",
+          "group": "ui_motion_body",
+          "motion": "motion_033",
+          "file": "assets/motions/community_3a2d496a483deb80d5e2b13b.mtn",
+          "category": "body",
+          "fadeIn": 1000,
+          "fadeOut": 1000
+        }
+      ],
+      "expressions": [
+        {
+          "id": 0,
+          "name": "rana/angry01",
+          "group": "ui_expression#3",
+          "motion": "exp_000",
+          "file": "assets/expressions/community_95fa0f205dafb969e33ea017.json",
+          "flag": "heart_fav_1eee88888459d23d"
+        },
+        {
+          "id": 1,
+          "name": "rana/angry02",
+          "group": "ui_expression#3",
+          "motion": "exp_001",
+          "file": "assets/expressions/community_0b6e8814a827cc05e5616ae9.json",
+          "flag": "heart_fav_49a8e71a59ad3b4a"
+        },
+        {
+          "id": 2,
+          "name": "rana/angry03",
+          "group": "ui_expression#3",
+          "motion": "exp_002",
+          "file": "assets/expressions/community_99c44f6aa89ce21bbc6e5e20.json",
+          "flag": "heart_fav_1fa036ddbd15d56b"
+        },
+        {
+          "id": 3,
+          "name": "rana/bye01",
+          "group": "ui_expression#3",
+          "motion": "exp_003",
+          "file": "assets/expressions/community_51f40f644b9f6ef54b7eef54.json",
+          "flag": "heart_fav_e02ca4fd0ef7593e"
+        },
+        {
+          "id": 4,
+          "name": "rana/cry01",
+          "group": "ui_expression#3",
+          "motion": "exp_004",
+          "file": "assets/expressions/community_0577bcb44d96f2c26fb9c7e0.json",
+          "flag": "heart_fav_6828d2e416226e2d"
+        },
+        {
+          "id": 5,
+          "name": "rana/default",
+          "group": "ui_expression#3",
+          "motion": "exp_005",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_8448aae8de50281e"
+        },
+        {
+          "id": 6,
+          "name": "rana/idle01",
+          "group": "ui_expression#3",
+          "motion": "exp_006",
+          "file": "assets/expressions/community_70bd4909e97a7a6711eb44b7.json",
+          "flag": "heart_fav_8448aae8de50281e"
+        },
+        {
+          "id": 7,
+          "name": "rana/kime01",
+          "group": "ui_expression#3",
+          "motion": "exp_007",
+          "file": "assets/expressions/community_463aa33dd839c841dbaa9014.json",
+          "flag": "heart_fav_a6571ed0d8eb57ef"
+        },
+        {
+          "id": 8,
+          "name": "rana/niya01",
+          "group": "ui_expression#3",
+          "motion": "exp_008",
+          "file": "assets/expressions/community_a450a1340b17451f68c44610.json",
+          "flag": "heart_fav_ff4a1ec9b6736212"
+        },
+        {
+          "id": 9,
+          "name": "rana/sad01",
+          "group": "ui_expression#3",
+          "motion": "exp_009",
+          "file": "assets/expressions/community_19d3dadb904a522cf42096db.json",
+          "flag": "heart_fav_9da6ad6034324428"
+        },
+        {
+          "id": 10,
+          "name": "rana/serious01",
+          "group": "ui_expression#3",
+          "motion": "exp_010",
+          "file": "assets/expressions/community_09520c5395fc99c8b834eb84.json",
+          "flag": "heart_fav_52a7a9d9379577ff"
+        },
+        {
+          "id": 11,
+          "name": "rana/serious02",
+          "group": "ui_expression#3",
+          "motion": "exp_011",
+          "file": "assets/expressions/community_aa9a899b0f3fb48d2eddb8fe.json",
+          "flag": "heart_fav_5db60ced1f3c00e1"
+        },
+        {
+          "id": 12,
+          "name": "rana/shame01",
+          "group": "ui_expression#3",
+          "motion": "exp_012",
+          "file": "assets/expressions/community_2932f2e2251aef95a2acf20d.json",
+          "flag": "heart_fav_0d56a1f18da7471f"
+        },
+        {
+          "id": 13,
+          "name": "rana/sigh01",
+          "group": "ui_expression#3",
+          "motion": "exp_013",
+          "file": "assets/expressions/community_d6bdcc125aada47c4873343c.json",
+          "flag": "heart_fav_4a3b08cb1860f583"
+        },
+        {
+          "id": 14,
+          "name": "rana/smile01",
+          "group": "ui_expression#3",
+          "motion": "exp_014",
+          "file": "assets/expressions/community_a4018a88f86df05d955a59c4.json",
+          "flag": "heart_fav_e5c6e5835935edff"
+        },
+        {
+          "id": 15,
+          "name": "rana/smile02",
+          "group": "ui_expression#3",
+          "motion": "exp_015",
+          "file": "assets/expressions/community_d618ebb45891894f690f9924.json",
+          "flag": "heart_fav_8f04d2060ea390e6"
+        },
+        {
+          "id": 16,
+          "name": "rana/smile04",
+          "group": "ui_expression#3",
+          "motion": "exp_016",
+          "file": "assets/expressions/community_5b8af76aaf0a688108d13663.json",
+          "flag": "heart_fav_d0f2d5474b986906"
+        },
+        {
+          "id": 17,
+          "name": "rana/surprised01",
+          "group": "ui_expression#3",
+          "motion": "exp_017",
+          "file": "assets/expressions/community_b8a92898c542579f4e1f1c92.json",
+          "flag": "heart_fav_bfd900fd7bf9b2ac"
+        },
+        {
+          "id": 18,
+          "name": "rana/thinking01",
+          "group": "ui_expression#3",
+          "motion": "exp_018",
+          "file": "assets/expressions/community_8e6bc2789842345a531b0326.json",
+          "flag": "heart_fav_c92e8361531197e6"
+        }
+      ],
+      "hitRegions": {
+        "expression": [
+          689.763289750739,
+          67.22982341667208,
+          1329.657307877155,
+          466.8364220409002
+        ],
+        "voice": [
+          781.1767209116556,
+          466.8364220409002,
+          1238.2438767162384,
+          897.181989790069
+        ],
+        "body": [
+          735.4700053311974,
+          897.181989790069,
+          1283.9505922966966,
+          1429.6435766256577
+        ],
+        "left": [
+          1283.9505922966966,
+          897.181989790069,
+          1832.431179262196,
+          1943.0886782171183
+        ],
+        "right": [
+          186.98941836569782,
+          897.181989790069,
+          735.4700053311974,
+          1943.0886782171183
+        ],
+        "wardrobe": [
+          735.4700053311974,
+          1429.6435766256577,
+          1283.9505922966966,
+          1943.0886782171183
+        ],
+        "menu": [
+          621.2032163800516,
+          1943.0886782171183,
+          1398.2173812478425,
+          2848.012864802791
+        ]
+      },
+      "cubism3": false,
+      "modelId": "garupa_l2d_carrier_rana_costume_019"
     }
   ],
   "voices": [
