@@ -1,0 +1,2097 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "assets/wardrobe/072.moc",
+  "textures": [
+    "assets/wardrobe/page_01.png"
+  ],
+  "options": {
+    "id": "garupa_l2d_carrier_hagumi_wardrobe_072",
+    "scale_factor": 0.36,
+    "position_y": 2.4,
+    "tex_fixed": true,
+    "tex_type": 0
+  },
+  "hit_areas": [
+    {
+      "name": "choice_0",
+      "id": "choice_0",
+      "motion": "tap_choice_0",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_1",
+      "id": "choice_1",
+      "motion": "tap_choice_1",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_2",
+      "id": "choice_2",
+      "motion": "tap_choice_2",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_3",
+      "id": "choice_3",
+      "motion": "tap_choice_3",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_4",
+      "id": "choice_4",
+      "motion": "tap_choice_4",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_5",
+      "id": "choice_5",
+      "motion": "tap_choice_5",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_6",
+      "id": "choice_6",
+      "motion": "tap_choice_6",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_7",
+      "id": "choice_7",
+      "motion": "tap_choice_7",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_8",
+      "id": "choice_8",
+      "motion": "tap_choice_8",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_9",
+      "id": "choice_9",
+      "motion": "tap_choice_9",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "prev",
+      "id": "prev",
+      "motion": "tap_prev",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "next",
+      "id": "next",
+      "motion": "tap_next",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "back",
+      "id": "back",
+      "motion": "tap_back",
+      "order": 110,
+      "ignore_visibility": true
+    }
+  ],
+  "motions": {
+    "start": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "tap_back": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_back_072#9"
+      }
+    ],
+    "show_page_1#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_01.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "show_page_2#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_02.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "show_page_3#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_03.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 2"
+          }
+        ]
+      }
+    ],
+    "show_page_4#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_04.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 3"
+          }
+        ]
+      }
+    ],
+    "show_page_5#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_05.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 4"
+          }
+        ]
+      }
+    ],
+    "show_page_6#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_06.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 5"
+          }
+        ]
+      }
+    ],
+    "show_page_7#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_07.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 6"
+          }
+        ]
+      }
+    ],
+    "show_page_8#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_08.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 7"
+          }
+        ]
+      }
+    ],
+    "show_page_9#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_09.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 8"
+          }
+        ]
+      }
+    ],
+    "show_page_10#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_10.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 9"
+          }
+        ]
+      }
+    ],
+    "show_page_11#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "replace_tex 0 assets/wardrobe/page_11.png",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 10"
+          }
+        ]
+      }
+    ],
+    "tap_choice_0": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_001#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_011#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_021#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_031#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_041#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_051#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_061#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_071#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_081#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_091#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_101#9"
+      }
+    ],
+    "tap_choice_1": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_002#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_012#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_022#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_032#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_042#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_052#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_062#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_072#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_082#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_092#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_102#9"
+      }
+    ],
+    "tap_choice_2": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_003#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_013#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_023#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_033#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_043#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_053#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_063#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_073#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_083#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_093#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_103#9"
+      }
+    ],
+    "tap_choice_3": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_004#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_014#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_024#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_034#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_044#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_054#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_064#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_074#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_084#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_094#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_104#9"
+      }
+    ],
+    "tap_choice_4": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_005#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_015#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_025#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_035#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_045#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_055#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_065#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_075#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_085#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_095#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_105#9"
+      }
+    ],
+    "tap_choice_5": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_006#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_016#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_026#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_036#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_046#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_056#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_066#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_076#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_086#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_096#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_106#9"
+      }
+    ],
+    "tap_choice_6": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_007#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_017#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_027#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_037#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_047#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_057#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_067#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_077#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_087#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_097#9"
+      }
+    ],
+    "tap_choice_7": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_008#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_018#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_028#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_038#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_048#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_058#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_068#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_078#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_088#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_098#9"
+      }
+    ],
+    "tap_choice_8": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_009#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_019#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_029#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_039#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_049#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_059#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_069#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_079#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_089#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_099#9"
+      }
+    ],
+    "tap_choice_9": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_010#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_020#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_030#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_040#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_050#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_060#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_070#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_080#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_090#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_hagumi ws_wardrobe_select_100#9"
+      }
+    ],
+    "tap_prev": [
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "next_mtn": "show_page_1#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "next_mtn": "show_page_2#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "next_mtn": "show_page_3#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "next_mtn": "show_page_4#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "next_mtn": "show_page_5#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "next_mtn": "show_page_6#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "next_mtn": "show_page_7#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "next_mtn": "show_page_8#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "next_mtn": "show_page_9#9"
+      },
+      {
+        "name": "10",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 10"
+          }
+        ],
+        "next_mtn": "show_page_10#9"
+      }
+    ],
+    "tap_next": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "next_mtn": "show_page_2#9"
+      },
+      {
+        "name": "1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "next_mtn": "show_page_3#9"
+      },
+      {
+        "name": "2",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 2"
+          }
+        ],
+        "next_mtn": "show_page_4#9"
+      },
+      {
+        "name": "3",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 3"
+          }
+        ],
+        "next_mtn": "show_page_5#9"
+      },
+      {
+        "name": "4",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 4"
+          }
+        ],
+        "next_mtn": "show_page_6#9"
+      },
+      {
+        "name": "5",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 5"
+          }
+        ],
+        "next_mtn": "show_page_7#9"
+      },
+      {
+        "name": "6",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 6"
+          }
+        ],
+        "next_mtn": "show_page_8#9"
+      },
+      {
+        "name": "7",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 7"
+          }
+        ],
+        "next_mtn": "show_page_9#9"
+      },
+      {
+        "name": "8",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 8"
+          }
+        ],
+        "next_mtn": "show_page_10#9"
+      },
+      {
+        "name": "9",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 9"
+          }
+        ],
+        "next_mtn": "show_page_11#9"
+      }
+    ]
+  }
+}

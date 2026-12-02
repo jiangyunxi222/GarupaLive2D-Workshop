@@ -1,0 +1,138 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "assets/wardrobe/003.moc",
+  "textures": [
+    "assets/wardrobe/page_01.png"
+  ],
+  "options": {
+    "tex_fixed": true,
+    "id": "garupa_fe8cf620ac3bef35_2_wardrobe_003"
+  },
+  "hit_areas": [
+    {
+      "name": "choice_0",
+      "id": "choice_0",
+      "motion": "tap_choice_0",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_1",
+      "id": "choice_1",
+      "motion": "tap_choice_1",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_2",
+      "id": "choice_2",
+      "motion": "tap_choice_2",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "choice_3",
+      "id": "choice_3",
+      "motion": "tap_choice_3",
+      "order": 110,
+      "ignore_visibility": true
+    },
+    {
+      "name": "back",
+      "id": "back",
+      "motion": "tap_back",
+      "order": 110,
+      "ignore_visibility": true
+    }
+  ],
+  "motions": {
+    "start": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "tap_back": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "start_mtn garupa_fe8cf620ac3bef35_2 ws_wardrobe_close#9"
+      }
+    ],
+    "tap_choice_0": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_fe8cf620ac3bef35_2 ws_wardrobe_select_001#9"
+      }
+    ],
+    "tap_choice_1": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_fe8cf620ac3bef35_2 ws_wardrobe_select_002#9"
+      }
+    ],
+    "tap_choice_2": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_fe8cf620ac3bef35_2 ws_wardrobe_select_003#9"
+      }
+    ],
+    "tap_choice_3": [
+      {
+        "name": "0",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_page",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "start_mtn garupa_fe8cf620ac3bef35_2 ws_wardrobe_select_004#9"
+      }
+    ]
+  }
+}

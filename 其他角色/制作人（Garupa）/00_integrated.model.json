@@ -174,6 +174,73 @@
         "name": "切换表情",
         "command": "next_exp"
       }
+    ],
+    "start": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "add_submodel 001_wardrobe_trigger.model.json 2",
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
+      }
+    ],
+    "ws_wardrobe_show#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "remove_submodel 001_wardrobe_trigger.model.json; add_submodel 001_wardrobe.model.json 3"
+      }
+    ],
+    "ws_wardrobe_close#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_wardrobe_trigger.model.json 2"
+      }
+    ],
+    "ws_wardrobe_select_001#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_wardrobe_close#9"
+      }
     ]
   },
   "physics": "assets/8f75db25c8560c73fa3cd095.physics.json",

@@ -17,6 +17,14 @@
     "assets/04783efcb1f5c4494738485c.exp.json": "04783efcb1f5c4494738485c90c4dc261183ec42ff6da2dc0555e7bac4937b63",
     "assets/1aed5cb9c42b0a70bde89592.exp.json": "1aed5cb9c42b0a70bde89592c425dc687374ac04cb549afd20d1e78167da0326",
     "assets/1266f5237b837b20853eba47.exp.json": "1266f5237b837b20853eba47861291d068e3b1ab63f511cfbf7b330dcb3f1f7b",
-    "00_integrated.model.json": "ab6f899262b2f81e0a7fd320c29be32aaae8694e19c6809f61a577d6c4abf88a"
-  }
+    "00_integrated.model.json": "9ee59c4d42f641e08a09842660bb8feb22267d9ae063d20d744f6190e80eb938",
+    "assets/wardrobe/page_01.png": "3cfc0d565418df6cc3af0c571d69397c94362361341c5be7b8bc76482e24a780",
+    "assets/wardrobe/transparent.png": "391590d092f57b13968ea0174fda8726918550f84594de498c72482f1f2e9623",
+    "assets/wardrobe/001_trigger.moc": "68f3f5b0444314f3305415f5c5afc8a1834c92142f9cea09846717ce0ee6b373",
+    "001_wardrobe_trigger.model.json": "d8fb348124b3cd81a3d3302f9daeb7924fea66d8d671946151dc4cfe6025b9ba",
+    "assets/wardrobe/001.moc": "939b337d116b0e93a0c7a396614429dd88992095fe097699a4bfc06ee1990cfa",
+    "001_wardrobe.model.json": "baeb9fa5d326ff0c954d05aca1a199a5671df8dc5d3cca3f28571fe30b5ecc7b"
+  },
+  "assets": 17,
+  "workshop_wardrobe_revision": 1
 }

@@ -57,8 +57,24 @@
     "assets/021afe2990632066c9556d77.moc": "021afe2990632066c9556d773f0e5cabfa366457d3aeada212b4e235c1b6226b",
     "assets/3a3ac9a8d01dc76c7c44d97e.png": "3a3ac9a8d01dc76c7c44d97e554a0f7490204407d26ff5e800238bc933d9adb0",
     "assets/dacea57cf301c3df665a0ebb.physics.json": "dacea57cf301c3df665a0ebb341fbd7d29a58be7b2ab2e7079e5adc893996b21",
-    "00_integrated.model.json": "d8eac9dbd6c750a45a72da5dac9dd6b90deecdf6e745c8401514f4e81b814d2e",
-    "002_costume.model.json": "c20347307fc337421b83a4270d0d055d4e86d2278074ce203a6c9a9a661aea40",
-    "003_costume.model.json": "a93b5cead1463a789128af2a0852a75f01425ef521474679ff20af3225322353"
-  }
+    "00_integrated.model.json": "f59b32400bdc30c67c73a5d933c73065e99dac334d9049a96fd28bae43663098",
+    "002_costume.model.json": "e97c3285c82d87810ae560acb23db0fb6fc840b5c92114aa48fcf3f732cc05dd",
+    "003_costume.model.json": "d4e383338d99f1b0cd71f5b045ffb89909f7b26799f23cb20af22aa05d2e9bae",
+    "assets/wardrobe/page_01.png": "eeb8eed2d64743afcce8f8f86542fbd2a58f042b835a8feb75abc25109911425",
+    "assets/wardrobe/transparent.png": "391590d092f57b13968ea0174fda8726918550f84594de498c72482f1f2e9623",
+    "assets/wardrobe/001_trigger.moc": "1869a3cd3619fd956dc16fe881d90104528ed693336a4880782a4d7006502447",
+    "001_wardrobe_trigger.model.json": "e76549b42639e58d3afe647ff92ba42f14e3af3d89997e79752638a7048a61ab",
+    "assets/wardrobe/001.moc": "e26aabfb4d7121c3f8e24359be0583f2dce083dfb70f3780e4625d30a3072fb6",
+    "001_wardrobe.model.json": "00cca8b033bd8730a0636386e0b8c430ea65d2745d655ce4b94e622ba66a4dc8",
+    "assets/wardrobe/002_trigger.moc": "03035c68c757152bfba4d7266457a22013af59152ff38e6528bec74f7d0e8669",
+    "002_wardrobe_trigger.model.json": "2956a17de956dbf31bef68be34b650f0c9e723495868e3a229a9023b2aededf3",
+    "assets/wardrobe/002.moc": "39930e5f9c3a72b4761e676f31ed6d23ab73eb729be322f5193b1f3a58762f4e",
+    "002_wardrobe.model.json": "99c97f2aeb441630f1855c2efa17f21bef705dc3b47d82366ddb8aac71982f3a",
+    "assets/wardrobe/003_trigger.moc": "8ecfb53e355858fae77d000417615d7dbdca7253926b128cc757fd5cc7f829c1",
+    "003_wardrobe_trigger.model.json": "902ab105ce33289e0b8806c919502c5efc457637b6f9f8639851dca4d8c9900a",
+    "assets/wardrobe/003.moc": "53c3574f2363f28872d80fa86df3fe777cae4ccfacd773fcc9171ea8d19cbbcb",
+    "003_wardrobe.model.json": "e1adf9292924e07353eeb332f647524e803a20a9e4977748b0624f20398b6b60"
+  },
+  "assets": 61,
+  "workshop_wardrobe_revision": 1
 }

@@ -211,6 +211,11 @@
             "name": "ws_switching",
             "type": 2,
             "code": "assign 0"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "carrier_restore_safe",
@@ -864,6 +869,11 @@
         "motion_duration": 1,
         "var_floats": [
           {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
             "name": "page_loop_costume",
             "type": 1,
             "code": "equal 1"
@@ -980,6 +990,20 @@
         "var_floats": [
           {
             "name": "ws_switching",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "next_mtn": "ws_action_gate#8"
+      },
+      {
+        "name": "wardrobe_open",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_open",
             "type": 1,
             "code": "equal 1"
           }
@@ -1517,7 +1541,8 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2"
+        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2",
+        "var_floats": []
       }
     ],
     "ws_close_menu#6": [
@@ -1643,6 +1668,121 @@
             "code": "assign 1"
           }
         ]
+      }
+    ],
+    "ws_wardrobe_enter_001#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_wardrobe_pause_menu#6; remove_submodel 001_menu.model.json; add_submodel 001_wardrobe.model.json 3"
+      }
+    ],
+    "ws_wardrobe_select_001#9": [
+      {
+        "name": "same",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "next_mtn": "ws_wardrobe_keep_costume#9"
+      }
+    ],
+    "ws_wardrobe_keep_costume#9": [
+      {
+        "name": "001",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_hitareas.model.json 2; start_mtn ws_start_costume_timer#9"
+      }
+    ],
+    "ws_wardrobe_back_001#9": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_wardrobe_open",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "command": "remove_submodel 001_wardrobe.model.json",
+        "next_mtn": "ws_open_menu_1#9"
       }
     ]
   },
