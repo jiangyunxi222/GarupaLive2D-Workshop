@@ -57,9 +57,9 @@
     "assets/021afe2990632066c9556d77.moc": "021afe2990632066c9556d773f0e5cabfa366457d3aeada212b4e235c1b6226b",
     "assets/3a3ac9a8d01dc76c7c44d97e.png": "3a3ac9a8d01dc76c7c44d97e554a0f7490204407d26ff5e800238bc933d9adb0",
     "assets/dacea57cf301c3df665a0ebb.physics.json": "dacea57cf301c3df665a0ebb341fbd7d29a58be7b2ab2e7079e5adc893996b21",
-    "00_integrated.model.json": "f59b32400bdc30c67c73a5d933c73065e99dac334d9049a96fd28bae43663098",
-    "002_costume.model.json": "e97c3285c82d87810ae560acb23db0fb6fc840b5c92114aa48fcf3f732cc05dd",
-    "003_costume.model.json": "d4e383338d99f1b0cd71f5b045ffb89909f7b26799f23cb20af22aa05d2e9bae",
+    "00_integrated.model.json": "a916d44e65712261d5d83d7ff7a0717d13aaf81f5e5634a3f79ecde7eb189e6c",
+    "002_costume.model.json": "b2dd21725db01dbda42ad294607071dfb22da6e2982368d8ba8c81c8736c1681",
+    "003_costume.model.json": "14d28c2d389fdad7e72aa5812299112d49674ffb6a178e5e2b5de1f089c30778",
     "assets/wardrobe/page_01.png": "eeb8eed2d64743afcce8f8f86542fbd2a58f042b835a8feb75abc25109911425",
     "assets/wardrobe/transparent.png": "391590d092f57b13968ea0174fda8726918550f84594de498c72482f1f2e9623",
     "assets/wardrobe/001_trigger.moc": "1869a3cd3619fd956dc16fe881d90104528ed693336a4880782a4d7006502447",
@@ -76,5 +76,13 @@
     "003_wardrobe.model.json": "e1adf9292924e07353eeb332f647524e803a20a9e4977748b0624f20398b6b60"
   },
   "assets": 61,
-  "workshop_wardrobe_revision": 1
+  "workshop_wardrobe_revision": 1,
+  "reference_models": {
+    "001_wardrobe.model.json": "00cca8b033bd8730a0636386e0b8c430ea65d2745d655ce4b94e622ba66a4dc8",
+    "002_wardrobe.model.json": "99c97f2aeb441630f1855c2efa17f21bef705dc3b47d82366ddb8aac71982f3a",
+    "003_wardrobe.model.json": "e1adf9292924e07353eeb332f647524e803a20a9e4977748b0624f20398b6b60"
+  },
+  "menu_policy": "native_choices",
+  "ex_choice_timeout_ms": 30000,
+  "viewerex_runtime_verified": false
 }

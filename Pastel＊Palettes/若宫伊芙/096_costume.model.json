@@ -623,11 +623,6 @@
             "name": "page_loop_costume",
             "type": 2,
             "code": "assign 0"
-          },
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
           }
         ],
         "fade_in": 0,
@@ -694,13 +689,7 @@
         "motion_duration": 1,
         "command": "start_mtn garupa_l2d_carrier_eve ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn garupa_l2d_carrier_eve ws_hide_text#5; stop_mtn 7; stop_mtn 2; stop_all_sounds; start_mtn garupa_l2d_carrier_eve ws_manual_voice_started_96#9",
         "next_mtn": "ws_voice_1_0#2",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
+        "var_floats": []
       }
     ],
     "ui_heart_expression#6": [
@@ -768,11 +757,6 @@
           },
           {
             "name": "page_loop_costume",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "ws_menu_open",
             "type": 2,
             "code": "assign 0"
           }
@@ -1336,248 +1320,6 @@
         "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_ready_96#9"
       }
     ],
-    "ws_voice_0_1#2": [
-      {
-        "name": "voice_0",
-        "sound": "assets/voices/curated_band4-001-017.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_1",
-        "sound": "assets/voices/curated_band4-001-023.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_2",
-        "sound": "assets/voices/curated_band4-001-041.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_3",
-        "sound": "assets/voices/curated_band4-002-052.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_4",
-        "sound": "assets/voices/curated_band4-003-052.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_5",
-        "sound": "assets/voices/curated_band4-004-035.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_6",
-        "sound": "assets/voices/curated_band4-005-001.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_7",
-        "sound": "assets/voices/curated_band4-005-006.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_8",
-        "sound": "assets/voices/curated_band4-005-047.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_9",
-        "sound": "assets/voices/curated_band4-006-011.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_10",
-        "sound": "assets/voices/curated_band4-006-015.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_11",
-        "sound": "assets/voices/curated_band4-006-026.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_12",
-        "sound": "assets/voices/curated_band4-007-003.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_13",
-        "sound": "assets/voices/curated_band4-007-017.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_14",
-        "sound": "assets/voices/curated_band4-007-022.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_15",
-        "sound": "assets/voices/curated_band4-010-014.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_16",
-        "sound": "assets/voices/curated_band4-010-037.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_17",
-        "sound": "assets/voices/curated_band4-011-006.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_18",
-        "sound": "assets/voices/curated_band4-011-037.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_19",
-        "sound": "assets/voices/curated_band4-011-044.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_20",
-        "sound": "assets/voices/curated_band4-012-032.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_21",
-        "sound": "assets/voices/curated_band4-012-033.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_22",
-        "sound": "assets/voices/curated_band4-013-029.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_23",
-        "sound": "assets/voices/curated_band4-014-025.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_24",
-        "sound": "assets/voices/curated_band4-018-045.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_25",
-        "sound": "assets/voices/curated_band4-019-022.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_26",
-        "sound": "assets/voices/curated_band4-020-056.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_27",
-        "sound": "assets/voices/curated_band4-013-036.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_28",
-        "sound": "assets/voices/curated_band4-020-031.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      },
-      {
-        "name": "voice_29",
-        "sound": "assets/voices/curated_band4-016-024.wav",
-        "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
-        "priority": 9,
-        "interruptable": true
-      }
-    ],
     "ws_voice_1_0#2": [
       {
         "name": "voice_0",
@@ -1848,6 +1590,248 @@
         "priority": 9,
         "interruptable": true,
         "text": "彩同学和千圣同学经常吵架啊？\n真的没问题吗？"
+      }
+    ],
+    "ws_voice_0_1#2": [
+      {
+        "name": "voice_0",
+        "sound": "assets/voices/curated_band4-001-017.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_1",
+        "sound": "assets/voices/curated_band4-001-023.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_2",
+        "sound": "assets/voices/curated_band4-001-041.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_3",
+        "sound": "assets/voices/curated_band4-002-052.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_4",
+        "sound": "assets/voices/curated_band4-003-052.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_5",
+        "sound": "assets/voices/curated_band4-004-035.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_6",
+        "sound": "assets/voices/curated_band4-005-001.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_7",
+        "sound": "assets/voices/curated_band4-005-006.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_8",
+        "sound": "assets/voices/curated_band4-005-047.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_9",
+        "sound": "assets/voices/curated_band4-006-011.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_10",
+        "sound": "assets/voices/curated_band4-006-015.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_11",
+        "sound": "assets/voices/curated_band4-006-026.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_12",
+        "sound": "assets/voices/curated_band4-007-003.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_13",
+        "sound": "assets/voices/curated_band4-007-017.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_14",
+        "sound": "assets/voices/curated_band4-007-022.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_15",
+        "sound": "assets/voices/curated_band4-010-014.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_16",
+        "sound": "assets/voices/curated_band4-010-037.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_17",
+        "sound": "assets/voices/curated_band4-011-006.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_18",
+        "sound": "assets/voices/curated_band4-011-037.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_19",
+        "sound": "assets/voices/curated_band4-011-044.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_20",
+        "sound": "assets/voices/curated_band4-012-032.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_21",
+        "sound": "assets/voices/curated_band4-012-033.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_22",
+        "sound": "assets/voices/curated_band4-013-029.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_23",
+        "sound": "assets/voices/curated_band4-014-025.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_24",
+        "sound": "assets/voices/curated_band4-018-045.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_25",
+        "sound": "assets/voices/curated_band4-019-022.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_26",
+        "sound": "assets/voices/curated_band4-020-056.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_27",
+        "sound": "assets/voices/curated_band4-013-036.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_28",
+        "sound": "assets/voices/curated_band4-020-031.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
+      },
+      {
+        "name": "voice_29",
+        "sound": "assets/voices/curated_band4-016-024.wav",
+        "command": "lip_sync enforce",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "priority": 9,
+        "interruptable": true
       }
     ],
     "ws_voice_1_1#2": [
@@ -2128,28 +2112,8 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
+        "var_floats": [],
         "next_mtn": "ws_voice_1_1#2"
-      },
-      {
-        "name": "captions_1_1",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "next_mtn": "ws_voice_0_1#2"
       }
     ],
     "ws_voice_gap#7": [
@@ -2159,284 +2123,6 @@
         "interruptable": true,
         "motion_duration": 2500,
         "post_command": "start_mtn garupa_l2d_carrier_eve ws_voice_ready_96#9"
-      }
-    ],
-    "web_cycle_action#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_eve ws_toggle_action#9"
-      }
-    ],
-    "web_cycle_voice#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_eve ws_toggle_voice#9"
-      }
-    ],
-    "web_cycle_costume#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_eve ws_toggle_costume#9"
-      }
-    ],
-    "ws_menu_timeout#5": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 60000,
-        "next_mtn": "ws_menu_close#6"
-      }
-    ],
-    "ws_menu_close#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_eve ws_close_menu#6; stop_mtn 5; stop_mtn 4; start_mtn garupa_l2d_carrier_eve ws_hide_text#5",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
-      }
-    ],
-    "ws_refresh_menu#9": [
-      {
-        "name": "000",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_000#9"
-      },
-      {
-        "name": "001",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_001#9"
-      },
-      {
-        "name": "010",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_010#9"
-      },
-      {
-        "name": "011",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_011#9"
-      },
-      {
-        "name": "100",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_100#9"
-      },
-      {
-        "name": "101",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_101#9"
-      },
-      {
-        "name": "110",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 0"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_110#9"
-      },
-      {
-        "name": "111",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve_costume_096_menu state_111#9"
-      }
-    ],
-    "ws_menu_mark_open#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_eve ws_hide_text#5; start_mtn ws_menu_timeout#5"
-      }
-    ],
-    "ws_wardrobe_pause_menu#6": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "command": "stop_mtn 4; stop_mtn 5",
-        "var_floats": [
-          {
-            "name": "ws_menu_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
       }
     ]
   },

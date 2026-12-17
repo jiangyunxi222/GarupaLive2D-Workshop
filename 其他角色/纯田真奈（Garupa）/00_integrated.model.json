@@ -213,7 +213,7 @@
             "code": "assign 0"
           },
           {
-            "name": "ws_wardrobe_open",
+            "name": "ws_caption_hold",
             "type": 2,
             "code": "assign 0"
           }
@@ -432,7 +432,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_0#9",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_action_1#9": [
@@ -464,7 +464,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_1#9",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_sync_page_loop_voice#9": [
@@ -538,7 +538,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_0#9",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_voice_1#9": [
@@ -570,7 +570,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_1#9",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_sync_page_loop_costume#9": [
@@ -639,7 +639,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_costume_0#9; stop_mtn 7",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_set_page_loop_costume_1#9": [
@@ -666,7 +666,7 @@
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
-        "post_command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_refresh_menu#9; start_mtn ws_tick#8"
+        "post_command": "start_mtn ws_tick#8"
       }
     ],
     "ws_after_sync#9": [
@@ -738,6 +738,11 @@
             "name": "page_loop_action",
             "type": 1,
             "code": "equal 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_action_0#9"
@@ -752,6 +757,11 @@
             "name": "page_loop_action",
             "type": 1,
             "code": "equal 0"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_action_1#9"
@@ -768,6 +778,11 @@
             "name": "page_loop_voice",
             "type": 1,
             "code": "equal 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_voice_0#9"
@@ -782,6 +797,11 @@
             "name": "page_loop_voice",
             "type": 1,
             "code": "equal 0"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_voice_1#9"
@@ -798,6 +818,11 @@
             "name": "page_loop_costume",
             "type": 1,
             "code": "equal 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_costume_0#9"
@@ -812,6 +837,11 @@
             "name": "page_loop_costume",
             "type": 1,
             "code": "equal 0"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_set_page_loop_costume_1#9"
@@ -868,11 +898,6 @@
         "interruptable": true,
         "motion_duration": 1,
         "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 0"
-          },
           {
             "name": "page_loop_costume",
             "type": 1,
@@ -1001,13 +1026,7 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
-          }
-        ],
+        "var_floats": [],
         "next_mtn": "ws_action_gate#8"
       }
     ],
@@ -1255,6 +1274,66 @@
     ],
     "ws_voice_gate#8": [
       {
+        "name": "no_caption_start_1",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "next_mtn": "ws_tick#8",
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "costume_loading",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2"
+      },
+      {
         "name": "start_1",
         "priority": 9,
         "interruptable": true,
@@ -1305,6 +1384,11 @@
             "name": "ws_voice_busy",
             "type": 2,
             "code": "assign 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 1,
+            "code": "equal 0"
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_run#6"
@@ -1509,6 +1593,11 @@
             "name": "ws_voice_ready",
             "type": 2,
             "code": "assign 1"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "next_mtn": "ws_reset_child#9"
@@ -1541,24 +1630,35 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_menu_mark_open#6; remove_submodel 001_hitareas.model.json; remove_submodel 001_menu.model.json; add_submodel 001_menu.model.json 2",
-        "var_floats": []
-      }
-    ],
-    "ws_close_menu#6": [
-      {
-        "name": "001",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
         "var_floats": [
           {
             "name": "selected_costume",
             "type": 1,
             "code": "equal 1"
+          },
+          {
+            "name": "ws_switching",
+            "type": 1,
+            "code": "equal 0"
           }
         ],
-        "command": "remove_submodel 001_menu.model.json; add_submodel 001_hitareas.model.json 2"
+        "next_mtn": "ui_main#4"
+      }
+    ],
+    "ws_close_menu#6": [
+      {
+        "name": "dismiss",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "command": "stop_mtn 4; hide_text",
+        "var_floats": [
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
       }
     ],
     "ws_hide_text#5": [
@@ -1567,7 +1667,14 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "hide_text"
+        "command": "hide_text",
+        "var_floats": [
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ]
       }
     ],
     "ws_voice_finished_1#9": [
@@ -1670,37 +1777,6 @@
         ]
       }
     ],
-    "ws_wardrobe_enter_001#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "costume_loading",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "ws_switching",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_wardrobe_pause_menu#6; remove_submodel 001_menu.model.json; add_submodel 001_wardrobe.model.json 3"
-      }
-    ],
     "ws_wardrobe_select_001#9": [
       {
         "name": "same",
@@ -1708,11 +1784,6 @@
         "interruptable": true,
         "motion_duration": 1,
         "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
-          },
           {
             "name": "costume_loading",
             "type": 1,
@@ -1727,62 +1798,434 @@
             "name": "ws_costume_due",
             "type": 2,
             "code": "assign 0"
+          },
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
-        "next_mtn": "ws_wardrobe_keep_costume#9"
+        "next_mtn": "ws_start_costume_timer#9"
       }
     ],
-    "ws_wardrobe_keep_costume#9": [
+    "ui_main#4": [
       {
-        "name": "001",
+        "name": "state_000",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "循环动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "循环语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "循环换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_001",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "循环动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "循环语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "停止换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_010",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "循环动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "停止语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "循环换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_011",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "循环动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "停止语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "停止换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_100",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "停止动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "循环语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "循环换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_101",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "停止动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "循环语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "停止换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 0"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_110",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "停止动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "停止语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "循环换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 0"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      },
+      {
+        "name": "state_111",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "停止动作",
+            "next_mtn": "ws_toggle_action#9"
+          },
+          {
+            "text": "停止语音",
+            "next_mtn": "ws_toggle_voice#9"
+          },
+          {
+            "text": "停止换装",
+            "next_mtn": "ws_toggle_costume#9"
+          },
+          {
+            "text": "恢复待机",
+            "next_mtn": "ws_reset#9"
+          },
+          {
+            "text": "选择衣装",
+            "next_mtn": "ui_wardrobe_1#4"
+          }
+        ],
+        "var_floats": [
+          {
+            "name": "page_loop_action",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_voice",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "page_loop_costume",
+            "type": 1,
+            "code": "equal 1"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      }
+    ],
+    "ui_wardrobe_1#4": [
+      {
+        "name": "page_1",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
+          {
+            "text": "01  演出服·sumimi",
+            "next_mtn": "ws_wardrobe_select_001#9"
+          },
+          {
+            "text": "返回主菜单",
+            "next_mtn": "ui_main#4"
+          }
+        ],
+        "command": "stop_mtn 11; start_mtn ws_hold_captions#11"
+      }
+    ],
+    "ws_hold_captions#11": [
+      {
+        "name": "hold",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 30000,
+        "var_floats": [
+          {
+            "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ],
+        "next_mtn": "ws_release_captions#11"
+      }
+    ],
+    "ws_release_captions#11": [
+      {
+        "name": "release",
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
         "var_floats": [
           {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_wardrobe_open",
+            "name": "ws_caption_hold",
             "type": 2,
             "code": "assign 0"
           }
-        ],
-        "command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_hitareas.model.json 2; start_mtn ws_start_costume_timer#9"
-      }
-    ],
-    "ws_wardrobe_back_001#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ],
-        "command": "remove_submodel 001_wardrobe.model.json",
-        "next_mtn": "ws_open_menu_1#9"
+        ]
       }
     ]
   },

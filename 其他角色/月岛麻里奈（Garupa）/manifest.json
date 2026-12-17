@@ -54,11 +54,11 @@
     "assets/46c27b965f7015ceb2a3ca4e.mtn": "46c27b965f7015ceb2a3ca4ef32b7f04ed36cf4d6b0f641135cdffb2a57f233e",
     "assets/e0ad63799028cc19f00486f3.moc": "e0ad63799028cc19f00486f3837a2fa1ad68f123e3745f11e59c2b53a3475eea",
     "assets/99d821bfeb74d8fd08d24271.png": "99d821bfeb74d8fd08d24271320da2845eacf9088dadd4bad689c2ef528f65f9",
-    "00_integrated.model.json": "6bdc35417085ae65441bd7de5fc2ad5af39f500312139f14c6e068b6430024f9",
-    "002_costume.model.json": "ae5c277b4be34839edf96681edacd6a22b19893074b3d085aa6daef8aaf30483",
-    "003_costume.model.json": "670717333af2362ba5509f4221422ebb8737084211554e1a9176bf2e7565d142",
-    "004_costume.model.json": "c8d0e40b68ca5efb0611f88aa45c8e0af29b4f353fe56da3a58034c01624b6e3",
-    "005_costume.model.json": "f64451cc0e7ea61be6794e5864ab13029be92a3f3edba70efc8d8b13d0c02956",
+    "00_integrated.model.json": "d036c1f618e8e43e9c1095954ce897f8b935bb6ae436d6ba27a280b3e68e44e5",
+    "002_costume.model.json": "584b9d9325f87ecb61eb1b34a8f3256e3798cec0943a804d4fc323ca6dc8e68c",
+    "003_costume.model.json": "4dcf08d93f8833a0df2e03b874273d27ca4b351405a77488ef8d493942f49335",
+    "004_costume.model.json": "57ef2e4ef8c810fd3e34589cabff95a9628eaacf817a984e07e395be3be080c4",
+    "005_costume.model.json": "6b2b9efd09ed649c342db65a44f92b116ad261c7527259559278c8ff5bb5a185",
     "assets/wardrobe/page_01.png": "555a4d9326089477ff7c60a99c3ad0b274299c76e4c7fb9a357c3b5752ef0100",
     "assets/wardrobe/transparent.png": "391590d092f57b13968ea0174fda8726918550f84594de498c72482f1f2e9623",
     "assets/wardrobe/001_trigger.moc": "8441125a248651ed28d7e057522f4d57ddeae0bd8361ee6adc4ced1dd709e8cb",
@@ -83,5 +83,15 @@
     "005_wardrobe.model.json": "927afcbac3746b9f56ef46bd0a090e40bff0b594833cbbcf29ba282439639129"
   },
   "assets": 62,
-  "workshop_wardrobe_revision": 1
+  "workshop_wardrobe_revision": 1,
+  "reference_models": {
+    "001_wardrobe.model.json": "70daf474644ddf4add9143c02b49abef71a2081db29ff216dae3244b74df9a68",
+    "002_wardrobe.model.json": "f30406c982d8057afcda63517155b19fb7a15e7f4ade987f2104bfb1cdb81437",
+    "003_wardrobe.model.json": "bab7e8e8f37230ce83a4b385f2b74d2327eadbdb92996152ed457cc7465b4794",
+    "004_wardrobe.model.json": "74d2e322174eadc5a82d49fc4317fb3f3a480048acb6eef006ab410557642281",
+    "005_wardrobe.model.json": "927afcbac3746b9f56ef46bd0a090e40bff0b594833cbbcf29ba282439639129"
+  },
+  "menu_policy": "native_choices",
+  "ex_choice_timeout_ms": 30000,
+  "viewerex_runtime_verified": false
 }

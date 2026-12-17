@@ -122,13 +122,7 @@
         "interruptable": true,
         "motion_duration": 1,
         "command": "add_submodel 001_wardrobe_trigger.model.json 2",
-        "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
+        "var_floats": []
       }
     ],
     "ws_wardrobe_show#9": [
@@ -137,40 +131,16 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "command": "remove_submodel 001_wardrobe_trigger.model.json; add_submodel 001_wardrobe.model.json 3"
+        "next_mtn": "ui_wardrobe_1#4"
       }
     ],
     "ws_wardrobe_close#9": [
       {
-        "name": "run",
+        "name": "dismiss",
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ],
-        "command": "remove_submodel 001_wardrobe.model.json; add_submodel 001_wardrobe_trigger.model.json 2"
+        "command": "hide_text"
       }
     ],
     "ws_wardrobe_select_001#9": [
@@ -188,19 +158,26 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
+        "var_floats": [],
+        "command": "change_model 002_costume.model.json"
+      }
+    ],
+    "ui_wardrobe_1#4": [
+      {
+        "name": "page_1",
+        "text": "Garupa",
+        "text_duration": 30000,
+        "interruptable": true,
+        "choices": [
           {
-            "name": "ws_wardrobe_open",
-            "type": 1,
-            "code": "equal 1"
+            "text": "01  演出服",
+            "next_mtn": "ws_wardrobe_select_001#9"
           },
           {
-            "name": "ws_wardrobe_open",
-            "type": 2,
-            "code": "assign 0"
+            "text": "02  剧情衣装",
+            "next_mtn": "ws_wardrobe_select_002#9"
           }
-        ],
-        "command": "remove_submodel 001_wardrobe.model.json; change_model 002_costume.model.json"
+        ]
       }
     ]
   },

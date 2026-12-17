@@ -39,10 +39,10 @@
     "assets/70d1332d5357ad46af8a5689.moc": "70d1332d5357ad46af8a56899e375892347d56ef34f0e5df752de2bfaa23c626",
     "assets/2fa35b01535f0832faf4e97b.png": "2fa35b01535f0832faf4e97bf456ae0c47668c39a82be3c255716168fb9bd1be",
     "assets/ad8a9f545c332ced00292d61.physics.json": "ad8a9f545c332ced00292d61806d57bbf9c268628a6268a4e33346b5580bdb49",
-    "00_integrated.model.json": "8ad9c2092673cc6f80a3a5c2cb1f426c56474912a6a789a3ed3a086a16c3c7a1",
-    "002_costume.model.json": "940467af999d08a95a9582a6086a82a55ee5e9a9271ea8d12bf3a497dfafa3b7",
-    "003_costume.model.json": "aecc0ee6aea54b16b42b937f9465b59ecce1de4700c5e36317968eb245eaadb6",
-    "004_costume.model.json": "7ef31030cca0d684b9269cb168b4cf4c661fdecab2bcf1ad70fa5c09c7c12685",
+    "00_integrated.model.json": "8cec5d1e40d5a81e46641fb011b621419dbc4875582e47db617cae123d8ef83e",
+    "002_costume.model.json": "536e1ee76ea7624c218d299f3f3f03c6fabd8466d44885ebd636d6862bfe24d9",
+    "003_costume.model.json": "8839dfd1fe2129a07dbc4f9a2141d392ed42566d20bde22671e747d237c5dc52",
+    "004_costume.model.json": "563a9306ee58960d5279679cffb49a53f354622afd2aa9af79f4ffda430b3d16",
     "assets/wardrobe/page_01.png": "982b8c8643e92706de33929382c569f7ded9c77cccf9f8478af95233f193155e",
     "assets/wardrobe/transparent.png": "391590d092f57b13968ea0174fda8726918550f84594de498c72482f1f2e9623",
     "assets/wardrobe/001_trigger.moc": "eb8f714109d1de9d6cc91e57f8b16c0b85996cb1b14cc0b26508527ed7b999d6",
@@ -63,5 +63,14 @@
     "004_wardrobe.model.json": "8b9e4d6a5adc521b6aaecc9c5f34c68e056094c576fc65d4662d6670adfc260e"
   },
   "assets": 45,
-  "workshop_wardrobe_revision": 1
+  "workshop_wardrobe_revision": 1,
+  "reference_models": {
+    "001_wardrobe.model.json": "6a99209a98cb712eb6e34fc2eb0e3ae3af93a90d993abc74a845c1e349f58ae7",
+    "002_wardrobe.model.json": "af67ffbbeb37ac48f2dcbcea27e7e3523727e14efcf3b6d084f4120f76b96d8c",
+    "003_wardrobe.model.json": "a6b2cbe93019728cb9c633908b119cc3485abc3b6228af4c8654f1c2adb25edd",
+    "004_wardrobe.model.json": "8b9e4d6a5adc521b6aaecc9c5f34c68e056094c576fc65d4662d6670adfc260e"
+  },
+  "menu_policy": "native_choices",
+  "ex_choice_timeout_ms": 30000,
+  "viewerex_runtime_verified": false
 }
