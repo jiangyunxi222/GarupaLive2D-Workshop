@@ -65,7 +65,7 @@
   },
   "hit_areas": [],
   "motions": {
-    "idle": [
+    "ws_stand": [
       {
         "name": "idle",
         "file": "assets/motions/rig_sync_4a82205b02ef87cfd9c0eb1c.mtn",
@@ -73,7 +73,8 @@
         "interruptable": true,
         "fade_in": 0,
         "fade_out": 1000,
-        "fade_in_loop": 0
+        "fade_in_loop": 0,
+        "file_loop": true
       }
     ],
     "ui_motion_body": [
@@ -82,9 +83,8 @@
         "file": "assets/motions/a84cd8c47345038d8fe5aba2b5cef579.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -93,9 +93,8 @@
         "file": "assets/motions/eda3a1ae327c1b48b1294a23e4573704.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 1000,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 1000,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -104,9 +103,8 @@
         "file": "assets/motions/1cc7fa239ad15c6bfac68e8d5e898583.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -115,9 +113,8 @@
         "file": "assets/motions/027433d5584a57c39f724f3f6c61f496.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -126,9 +123,8 @@
         "file": "assets/motions/8eb0b0df098d0735765f825cf0b76bb8.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -137,9 +133,8 @@
         "file": "assets/motions/14052f10dd4c594be26a16356039b0c9.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       },
@@ -148,9 +143,8 @@
         "file": "assets/motions/ea47f09c2d57fc6ed09f8dd1054583ec.mtn",
         "priority": 3,
         "interruptable": true,
-        "next_mtn": "idle",
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_manual_action_finished_93#9"
       }
@@ -209,24 +203,7 @@
         "post_command": "replace_tex 0 assets/textures/a3efaa92338af99d6166e545a6bd8e6d.png; replace_tex 1 assets/textures/2ee8f889293c56cb8d06c49ee114614d.png; start_mtn ui_heart_boot#6",
         "file": "assets/motions/rig_sync_4a82205b02ef87cfd9c0eb1c.mtn",
         "file_loop": true,
-        "next_mtn": "idle",
-        "var_floats": [
-          {
-            "name": "page_loop_action",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "page_loop_voice",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ],
+        "next_mtn": "ws_stand",
         "fade_in": 0,
         "fade_out": 1000,
         "fade_in_loop": 0
@@ -345,7 +322,7 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "start_mtn garupa_l2d_carrier_misaki ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn garupa_l2d_carrier_misaki ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn idle",
+        "command": "start_mtn garupa_l2d_carrier_misaki ws_close_menu#6; stop_mtn 5; stop_mtn 8; stop_mtn 4; start_mtn garupa_l2d_carrier_misaki ws_hide_text#5; stop_mtn 7; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; stop_mtn 2; stop_mtn 3; stop_all_sounds; clear_exp; parts unlock; lip_sync enable; start_mtn ws_stand",
         "var_floats": [
           {
             "name": "page_loop_action",
@@ -386,7 +363,7 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn idle",
+        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
         "var_floats": [
           {
             "name": "page_loop_action",
@@ -402,7 +379,7 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn idle",
+        "command": "stop_mtn 8; stop_mtn 0; stop_mtn 1; animations unlock; parameters unlock; start_mtn ws_stand",
         "var_floats": [
           {
             "name": "page_loop_action",
@@ -498,7 +475,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -510,7 +487,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 1000,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -522,7 +499,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -534,7 +511,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -546,7 +523,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -558,7 +535,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",
@@ -570,7 +547,7 @@
         "priority": 3,
         "interruptable": true,
         "fade_in": 500,
-        "fade_out": 1000,
+        "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
         "post_command": "start_mtn garupa_l2d_carrier_misaki ws_action_finished_93#9; start_mtn ws_action_gap#8",

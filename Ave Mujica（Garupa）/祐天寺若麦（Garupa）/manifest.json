@@ -14,9 +14,9 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model.json": "c04178b8271263b1de1824b2583faa1fb107dbe88ad0ab978169f53ec4dda7c2",
-    "002_costume.model.json": "666125e2a24c2802bfe863d273bca4f9609ad8ba1d427f025989c9df540bb632",
-    "00_integrated.model.json": "143a40bd0375cdda9295f86e1d3b3953f718ad524a7c20fae94a4449e5932b67",
+    "001_costume.model.json": "dc65178f20def1eae88440d4ce9947180ca529e62f0133cc252224fa8bb2dcb1",
+    "002_costume.model.json": "245f9a7f3b2fa2f2e23d0145e19ae07b796af39886442d7993e7e1f5e425d9ea",
+    "00_integrated.model.json": "aa689b8350d2f2ac51f6616fb521490c8ed9d93947a60a8fd6a3a31fb103f1af",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0a4380aa2436a364fd9da1a02028825d.exp.json": "ad2f94d92f7a4dd3c3814afc20eed3e0e6d1b824329facdad570f9cbe1a59c37",
     "assets/expressions/0bd239d79b21126cdca2af4c487da014.exp.json": "a74688930752bab22cbda028ce0584620c8d40d606d4bd100c37289e883affd0",
@@ -1253,5 +1253,6 @@
     "002_wardrobe.model.json": "c823d4e4379c3b384f3c8e894905c2d3bfbbafe7f1024eea2d2912ab7b276e4e"
   },
   "ex_choice_timeout_ms": 30000,
-  "menu_caption_guard": true
+  "menu_caption_guard": true,
+  "hold_action_end": true
 }
