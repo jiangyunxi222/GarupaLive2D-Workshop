@@ -15,7 +15,7 @@
   "policy_revision": 3,
   "files_sha256": {
     "001_costume.model.json": "7ec6f670d4072b7eb904f5c9d437edc53e8766b0c8468117746f87d7f9159a40",
-    "00_integrated.model.json": "1094cfe61b9685a78e503b9964da17661a54e998f41942f91d002430077fd565",
+    "00_integrated.model.json": "6fb8dc0364515a24befcab146691d5ec1b7b6d68ba92574348eaa35e438fd3e4",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0a7aa65862222eeda409404e20641792.exp.json": "cf301d59c236eabc831771e64f909a38ec73ed1b3e0a697b463e1fa57e4a91c3",
     "assets/expressions/1a32c6a585917803ffed300a2abcb7b7.exp.json": "00d0dcf6bf9671d97666056f2027e02f3c99fdb6201b7724bf65b6f92afa1007",

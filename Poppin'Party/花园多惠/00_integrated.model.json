@@ -457892,28 +457892,28 @@
     "ui_main#4": [
       {
         "name": "state_000",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n循环动作\n",
+            "text": "循环动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n循环语音\n",
+            "text": "循环语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n循环换装\n",
+            "text": "循环换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -457938,28 +457938,28 @@
       },
       {
         "name": "state_001",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n循环动作\n",
+            "text": "循环动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n循环语音\n",
+            "text": "循环语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n停止换装\n",
+            "text": "停止换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -457984,28 +457984,28 @@
       },
       {
         "name": "state_010",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n循环动作\n",
+            "text": "循环动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n停止语音\n",
+            "text": "停止语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n循环换装\n",
+            "text": "循环换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -458030,28 +458030,28 @@
       },
       {
         "name": "state_011",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n循环动作\n",
+            "text": "循环动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n停止语音\n",
+            "text": "停止语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n停止换装\n",
+            "text": "停止换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -458076,28 +458076,28 @@
       },
       {
         "name": "state_100",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n停止动作\n",
+            "text": "停止动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n循环语音\n",
+            "text": "循环语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n循环换装\n",
+            "text": "循环换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -458122,28 +458122,28 @@
       },
       {
         "name": "state_101",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n停止动作\n",
+            "text": "停止动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n循环语音\n",
+            "text": "循环语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n停止换装\n",
+            "text": "停止换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -458168,28 +458168,28 @@
       },
       {
         "name": "state_110",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n停止动作\n",
+            "text": "停止动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n停止语音\n",
+            "text": "停止语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n循环换装\n",
+            "text": "循环换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
@@ -458214,28 +458214,28 @@
       },
       {
         "name": "state_111",
-        "text": "Garupa<size=27>\u200b</size>",
+        "text": "Garupa",
         "text_duration": 30000,
         "interruptable": true,
         "choices": [
           {
-            "text": "\n停止动作\n",
+            "text": "停止动作",
             "next_mtn": "ws_toggle_action#9"
           },
           {
-            "text": "\n停止语音\n",
+            "text": "停止语音",
             "next_mtn": "ws_toggle_voice#9"
           },
           {
-            "text": "\n停止换装\n",
+            "text": "停止换装",
             "next_mtn": "ws_toggle_costume#9"
           },
           {
-            "text": "\n恢复待机\n",
+            "text": "恢复待机",
             "next_mtn": "ws_reset#9"
           },
           {
-            "text": "\n选择衣装\n",
+            "text": "选择衣装",
             "next_mtn": "ui_wardrobe_1#4"
           }
         ],
