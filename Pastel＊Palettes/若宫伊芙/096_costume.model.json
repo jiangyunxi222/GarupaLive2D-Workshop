@@ -848,7 +848,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -860,7 +860,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -872,7 +872,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -884,7 +884,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -896,7 +896,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -908,7 +908,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -920,7 +920,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -932,7 +932,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -944,7 +944,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -956,7 +956,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -968,7 +968,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -980,7 +980,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -992,7 +992,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1004,7 +1004,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1016,7 +1016,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1028,7 +1028,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1040,7 +1040,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1052,7 +1052,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1064,7 +1064,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1076,7 +1076,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1088,7 +1088,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1100,7 +1100,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1112,7 +1112,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1124,7 +1124,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1136,7 +1136,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1148,7 +1148,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1160,7 +1160,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1172,7 +1172,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1184,7 +1184,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1196,7 +1196,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1208,7 +1208,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1220,7 +1220,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1232,7 +1232,7 @@
         "fade_out": 0,
         "fade_in_loop": 500,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1244,7 +1244,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
       },
       {
@@ -1256,17 +1256,8 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_finished_96#1",
         "wrap_mode": 0
-      }
-    ],
-    "ws_action_gap#8": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 12000,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_action_ready_96#9"
       }
     ],
     "ws_voice_1_0#2": [
@@ -1546,7 +1537,7 @@
         "name": "voice_0",
         "sound": "assets/voices/curated_band4-001-017.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1554,7 +1545,7 @@
         "name": "voice_1",
         "sound": "assets/voices/curated_band4-001-023.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1562,7 +1553,7 @@
         "name": "voice_2",
         "sound": "assets/voices/curated_band4-001-041.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1570,7 +1561,7 @@
         "name": "voice_3",
         "sound": "assets/voices/curated_band4-002-052.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1578,7 +1569,7 @@
         "name": "voice_4",
         "sound": "assets/voices/curated_band4-003-052.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1586,7 +1577,7 @@
         "name": "voice_5",
         "sound": "assets/voices/curated_band4-004-035.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1594,7 +1585,7 @@
         "name": "voice_6",
         "sound": "assets/voices/curated_band4-005-001.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1602,7 +1593,7 @@
         "name": "voice_7",
         "sound": "assets/voices/curated_band4-005-006.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1610,7 +1601,7 @@
         "name": "voice_8",
         "sound": "assets/voices/curated_band4-005-047.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1618,7 +1609,7 @@
         "name": "voice_9",
         "sound": "assets/voices/curated_band4-006-011.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1626,7 +1617,7 @@
         "name": "voice_10",
         "sound": "assets/voices/curated_band4-006-015.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1634,7 +1625,7 @@
         "name": "voice_11",
         "sound": "assets/voices/curated_band4-006-026.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1642,7 +1633,7 @@
         "name": "voice_12",
         "sound": "assets/voices/curated_band4-007-003.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1650,7 +1641,7 @@
         "name": "voice_13",
         "sound": "assets/voices/curated_band4-007-017.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1658,7 +1649,7 @@
         "name": "voice_14",
         "sound": "assets/voices/curated_band4-007-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1666,7 +1657,7 @@
         "name": "voice_15",
         "sound": "assets/voices/curated_band4-010-014.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1674,7 +1665,7 @@
         "name": "voice_16",
         "sound": "assets/voices/curated_band4-010-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1682,7 +1673,7 @@
         "name": "voice_17",
         "sound": "assets/voices/curated_band4-011-006.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1690,7 +1681,7 @@
         "name": "voice_18",
         "sound": "assets/voices/curated_band4-011-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1698,7 +1689,7 @@
         "name": "voice_19",
         "sound": "assets/voices/curated_band4-011-044.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1706,7 +1697,7 @@
         "name": "voice_20",
         "sound": "assets/voices/curated_band4-012-032.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1714,7 +1705,7 @@
         "name": "voice_21",
         "sound": "assets/voices/curated_band4-012-033.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1722,7 +1713,7 @@
         "name": "voice_22",
         "sound": "assets/voices/curated_band4-013-029.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1730,7 +1721,7 @@
         "name": "voice_23",
         "sound": "assets/voices/curated_band4-014-025.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1738,7 +1729,7 @@
         "name": "voice_24",
         "sound": "assets/voices/curated_band4-018-045.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1746,7 +1737,7 @@
         "name": "voice_25",
         "sound": "assets/voices/curated_band4-019-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1754,7 +1745,7 @@
         "name": "voice_26",
         "sound": "assets/voices/curated_band4-020-056.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1762,7 +1753,7 @@
         "name": "voice_27",
         "sound": "assets/voices/curated_band4-013-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1770,7 +1761,7 @@
         "name": "voice_28",
         "sound": "assets/voices/curated_band4-020-031.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1778,7 +1769,7 @@
         "name": "voice_29",
         "sound": "assets/voices/curated_band4-016-024.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true
       }
@@ -1788,7 +1779,7 @@
         "name": "voice_0",
         "sound": "assets/voices/curated_band4-001-017.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "偶像……也就是唱唱歌，跳跳舞对吧！\n我之前一直在做模特，都是站着不动，\n拍摄照片就可以了"
@@ -1797,7 +1788,7 @@
         "name": "voice_1",
         "sound": "assets/voices/curated_band4-001-023.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "我叫若宫伊芙！\n至今一直在做模特的工作。\n这是我第一次涉足偶像这个领域，所以有很多不懂的地方……"
@@ -1806,7 +1797,7 @@
         "name": "voice_2",
         "sound": "assets/voices/curated_band4-001-041.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "那样岂不是在欺骗观众吗？\n这样有违武士之道！"
@@ -1815,7 +1806,7 @@
         "name": "voice_3",
         "sound": "assets/voices/curated_band4-002-052.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "如果一直找不到鼓手的话……\n我们这个组合就没法公开亮相了吗？\n那样的话，我们又该怎么办……？"
@@ -1824,7 +1815,7 @@
         "name": "voice_4",
         "sound": "assets/voices/curated_band4-003-052.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "只为我们量身定做的演出服……好厉害啊！\n和我当模特的时候完全不同。偶像真是个新鲜的职业"
@@ -1833,7 +1824,7 @@
         "name": "voice_5",
         "sound": "assets/voices/curated_band4-004-035.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "刚才到底是怎么回事？\n突然就听不见音乐了！\n演奏突然就停了！"
@@ -1842,7 +1833,7 @@
         "name": "voice_6",
         "sound": "assets/voices/curated_band4-005-001.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "这到底是怎么回事？音乐突然停止，什么都听不到……\n观众们都露出了一脸惊愕的表情"
@@ -1851,7 +1842,7 @@
         "name": "voice_7",
         "sound": "assets/voices/curated_band4-005-006.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "下次……我们接下来会面对什么呢？下次工作又会是什么时候？\n说不定我们的偶像乐队生涯就此结束了……？"
@@ -1860,7 +1851,7 @@
         "name": "voice_8",
         "sound": "assets/voices/curated_band4-005-047.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "好……我在武士道中学过，要相信他人。\n现在就是灵活运用这一点的时候吧"
@@ -1869,7 +1860,7 @@
         "name": "voice_9",
         "sound": "assets/voices/curated_band4-006-011.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "而且以前明明说过不用练习乐器，\n结果现在又要我们练习？这和之前说的不一样！"
@@ -1878,7 +1869,7 @@
         "name": "voice_10",
         "sound": "assets/voices/curated_band4-006-015.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "……感觉发生了好多事，我整个人都陷入了恐慌。\n我们今后真的还能走下去吗？"
@@ -1887,7 +1878,7 @@
         "name": "voice_11",
         "sound": "assets/voices/curated_band4-006-026.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "就算是事实，\n但也不该这样写啊？\n伤害他人是不对的，不是吗！？"
@@ -1896,7 +1887,7 @@
         "name": "voice_12",
         "sound": "assets/voices/curated_band4-007-003.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "哇啊……这就是特训吧！\n武士也从不在特训上偷懒，\n非常重视直面自己！"
@@ -1905,7 +1896,7 @@
         "name": "voice_13",
         "sound": "assets/voices/curated_band4-007-017.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "那么，特训到底是做什么呢？\n……啊！我知道了！接下来是要做那个吧？"
@@ -1914,7 +1905,7 @@
         "name": "voice_14",
         "sound": "assets/voices/curated_band4-007-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "嗯——是这样吗？\n那就是在特别寒冷的时候，穿着白色里衣跳进海里……"
@@ -1923,7 +1914,7 @@
         "name": "voice_15",
         "sound": "assets/voices/curated_band4-010-014.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "哇啊……！\n我们又能以Pastel＊Palettes的名义\n站在舞台上了！"
@@ -1932,7 +1923,7 @@
         "name": "voice_16",
         "sound": "assets/voices/curated_band4-010-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "你至今为止的努力都没有白费啊？\n彩同学一直都拼尽了全力！\n这并不是在浪费时间啊？"
@@ -1941,7 +1932,7 @@
         "name": "voice_17",
         "sound": "assets/voices/curated_band4-011-006.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "我们现在已经踏出了第一步，我不想半途而废！\n坚持自我，这才是武士道！"
@@ -1950,7 +1941,7 @@
         "name": "voice_18",
         "sound": "assets/voices/curated_band4-011-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "我也觉得彩同学的努力绝不是白费功夫。\n因为彩同学现在已经很厉害了！\n所以我们今后也一起加油吧"
@@ -1959,7 +1950,7 @@
         "name": "voice_19",
         "sound": "assets/voices/curated_band4-011-044.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "彩同学是一名武士。现在她作为武士，\n正因为同伴的温柔而深受感动！\n对吧？"
@@ -1968,7 +1959,7 @@
         "name": "voice_20",
         "sound": "assets/voices/curated_band4-012-032.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "售卖门票的时候，我听见路过的人说\n『这个乐队还在啊』。\n甚至还说『我还以为早就解散了』"
@@ -1977,7 +1968,7 @@
         "name": "voice_21",
         "sound": "assets/voices/curated_band4-012-033.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "真令人难过。大家拼命练习、努力，\n终于可以再次参加演唱会了……\n结果我们正在被观众遗忘"
@@ -1986,7 +1977,7 @@
         "name": "voice_22",
         "sound": "assets/voices/curated_band4-013-029.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "千圣同学！我们刚才一直在卖门票。\n然后突然下起了大雨……"
@@ -1995,7 +1986,7 @@
         "name": "voice_23",
         "sound": "assets/voices/curated_band4-014-025.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "彩同学的努力传达给粉丝们了！\n你的努力并没有白费！"
@@ -2004,7 +1995,7 @@
         "name": "voice_24",
         "sound": "assets/voices/curated_band4-018-045.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "麻弥同学的话有点难懂。\n但我也觉得彩同学非常闪耀夺目"
@@ -2013,7 +2004,7 @@
         "name": "voice_25",
         "sound": "assets/voices/curated_band4-019-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "彩同学一直都很努力！\n练习的时候她比任何人都要刻苦！\n就算正式登场也一定能够唱好的！所以……拜托你了！"
@@ -2022,7 +2013,7 @@
         "name": "voice_26",
         "sound": "assets/voices/curated_band4-020-056.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "拥抱是相亲相爱的证明！我最喜欢大家了！\n我们在一起，就是Pastel*Palettes！"
@@ -2031,7 +2022,7 @@
         "name": "voice_27",
         "sound": "assets/voices/curated_band4-013-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "我觉得彩同学已经有点走投无路了。\n果然还是去找她比较好……！"
@@ -2040,7 +2031,7 @@
         "name": "voice_28",
         "sound": "assets/voices/curated_band4-020-031.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "为了向大家传达武士道的美妙之处……\n我也会努力！！"
@@ -2049,29 +2040,10 @@
         "name": "voice_29",
         "sound": "assets/voices/curated_band4-016-024.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_eve ws_voice_finished_96#2",
         "priority": 9,
         "interruptable": true,
         "text": "彩同学和千圣同学经常吵架啊？\n真的没问题吗？"
-      }
-    ],
-    "ws_voice_run#6": [
-      {
-        "name": "captions_1_0",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [],
-        "next_mtn": "ws_voice_1_1#2"
-      }
-    ],
-    "ws_voice_gap#7": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 2500,
-        "post_command": "start_mtn garupa_l2d_carrier_eve ws_voice_ready_96#9"
       }
     ]
   },

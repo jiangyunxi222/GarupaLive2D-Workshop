@@ -61,72 +61,13 @@
     "battery": {}
   },
   "motions": {
-    "carrier_switch_000": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "lower 0"
-          },
-          {
-            "name": "costume_loading",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "costume_loading",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "command": ""
-      }
-    ],
     "carrier_random": [
       {
-        "name": "random_001",
+        "name": "only",
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "not_equal 1"
-          },
-          {
-            "name": "costume_loading",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "quiet_costume_switch",
-            "type": 2,
-            "code": "assign 1"
-          },
-          {
-            "name": "page_loop_costume",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "ws_costume_due",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
-            "name": "ws_switching",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ],
-        "next_mtn": "carrier_switch_000",
-        "command": "stop_mtn 7"
+        "var_floats": []
       }
     ],
     "restore_costume": [
@@ -216,6 +157,26 @@
             "name": "ws_caption_hold",
             "type": 2,
             "code": "assign 0"
+          },
+          {
+            "name": "ws_next_costume",
+            "type": 2,
+            "code": "init 0"
+          },
+          {
+            "name": "ws_next_voice",
+            "type": 2,
+            "code": "init 0"
+          },
+          {
+            "name": "ws_auto_loading",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_next_action_1",
+            "type": 2,
+            "code": "init 0"
           }
         ],
         "next_mtn": "carrier_restore_safe",
@@ -431,7 +392,7 @@
             "code": "assign 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_0#9",
+        "command": "stop_mtn 1; start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_0#9",
         "post_command": "start_mtn ws_tick#8"
       }
     ],
@@ -463,7 +424,7 @@
             "code": "assign 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_1#9",
+        "command": "stop_mtn 1; start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_action_1#9",
         "post_command": "start_mtn ws_tick#8"
       }
     ],
@@ -537,7 +498,7 @@
             "code": "assign 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_0#9",
+        "command": "stop_mtn 2; start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_0#9",
         "post_command": "start_mtn ws_tick#8"
       }
     ],
@@ -569,7 +530,7 @@
             "code": "assign 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_1#9",
+        "command": "stop_mtn 2; start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_voice_1#9",
         "post_command": "start_mtn ws_tick#8"
       }
     ],
@@ -636,6 +597,11 @@
             "name": "ws_costume_due",
             "type": 2,
             "code": "assign 0"
+          },
+          {
+            "name": "ws_auto_loading",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_costume_0#9; stop_mtn 7",
@@ -663,6 +629,11 @@
             "name": "ws_costume_due",
             "type": 2,
             "code": "assign 0"
+          },
+          {
+            "name": "ws_auto_loading",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_set_page_loop_costume_1#9; start_mtn ws_costume_wait#7",
@@ -687,21 +658,6 @@
             "code": "assign 0"
           },
           {
-            "name": "ws_action_ready",
-            "type": 2,
-            "code": "assign 1"
-          },
-          {
-            "name": "ws_voice_ready",
-            "type": 2,
-            "code": "assign 1"
-          },
-          {
-            "name": "ws_costume_due",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
             "name": "ws_switching",
             "type": 2,
             "code": "assign 0"
@@ -722,6 +678,21 @@
             "name": "page_loop_costume",
             "type": 1,
             "code": "equal 1"
+          },
+          {
+            "name": "ws_auto_loading",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_auto_loading",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
         "command": "start_mtn ws_costume_wait#7"
@@ -1020,14 +991,6 @@
           }
         ],
         "next_mtn": "ws_action_gate#8"
-      },
-      {
-        "name": "wardrobe_open",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [],
-        "next_mtn": "ws_action_gate#8"
       }
     ],
     "ws_action_gate#8": [
@@ -1074,17 +1037,12 @@
             "code": "equal 0"
           },
           {
-            "name": "ws_action_ready",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
             "name": "ws_action_busy",
             "type": 2,
             "code": "assign 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run"
+        "command": "start_mtn ws_pick_action_1#1"
       },
       {
         "name": "skip_page_loop_action",
@@ -1171,51 +1129,6 @@
         ]
       }
     ],
-    "ws_action_finished_1#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_action_busy",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
-      }
-    ],
-    "ws_action_ready_1#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_action_busy",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "ws_action_ready",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ]
-      }
-    ],
     "ws_manual_action_started_1#9": [
       {
         "name": "run",
@@ -1237,14 +1150,9 @@
             "name": "ws_action_busy",
             "type": 2,
             "code": "assign 1"
-          },
-          {
-            "name": "ws_action_ready",
-            "type": 2,
-            "code": "assign 0"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_show_page_loop_action_0#9"
+        "command": "stop_mtn 1; start_mtn garupa_l2d_carrier_mana_costume_001 ws_show_page_loop_action_0#9"
       }
     ],
     "ws_manual_action_finished_1#9": [
@@ -1316,11 +1224,6 @@
             "code": "equal 0"
           },
           {
-            "name": "ws_voice_ready",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
             "name": "ws_voice_busy",
             "type": 2,
             "code": "assign 1"
@@ -1331,7 +1234,7 @@
             "code": "equal 1"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2"
+        "command": "start_mtn ws_pick_silent_1#2"
       },
       {
         "name": "start_1",
@@ -1376,11 +1279,6 @@
             "code": "equal 0"
           },
           {
-            "name": "ws_voice_ready",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
             "name": "ws_voice_busy",
             "type": 2,
             "code": "assign 1"
@@ -1391,7 +1289,7 @@
             "code": "equal 0"
           }
         ],
-        "command": "start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_run#6"
+        "command": "start_mtn ws_pick_voice_1#2"
       },
       {
         "name": "skip_page_loop_voice",
@@ -1483,7 +1381,7 @@
         "name": "run",
         "priority": 9,
         "interruptable": true,
-        "motion_duration": 15000,
+        "motion_duration": 30000,
         "var_floats": [
           {
             "name": "page_loop_costume",
@@ -1516,29 +1414,23 @@
     ],
     "ws_auto_costume": [
       {
-        "name": "random_001",
+        "name": "only",
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
         "var_floats": [
           {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "not_equal 1"
-          },
-          {
-            "name": "costume_loading",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "quiet_costume_switch",
+            "name": "ws_switching",
             "type": 2,
-            "code": "assign 1"
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_costume_due",
+            "type": 2,
+            "code": "assign 0"
           }
         ],
-        "next_mtn": "carrier_switch_000",
-        "command": ""
+        "command": "start_mtn ws_costume_wait#7"
       }
     ],
     "ws_reset#9": [
@@ -1547,7 +1439,7 @@
         "priority": 9,
         "interruptable": true,
         "motion_duration": 1,
-        "command": "stop_mtn 7; stop_mtn 8; hide_text",
+        "command": "stop_mtn 1; stop_mtn 2; stop_mtn 7; stop_mtn 8; hide_text",
         "var_floats": [
           {
             "name": "page_loop_action",
@@ -1596,6 +1488,11 @@
           },
           {
             "name": "ws_caption_hold",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_auto_loading",
             "type": 2,
             "code": "assign 0"
           }
@@ -1677,51 +1574,6 @@
         ]
       }
     ],
-    "ws_voice_finished_1#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_voice_busy",
-            "type": 2,
-            "code": "assign 0"
-          }
-        ]
-      }
-    ],
-    "ws_voice_ready_1#9": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [
-          {
-            "name": "selected_costume",
-            "type": 1,
-            "code": "equal 1"
-          },
-          {
-            "name": "ws_voice_busy",
-            "type": 1,
-            "code": "equal 0"
-          },
-          {
-            "name": "ws_voice_ready",
-            "type": 2,
-            "code": "assign 1"
-          }
-        ]
-      }
-    ],
     "ws_manual_voice_started_1#9": [
       {
         "name": "run",
@@ -1743,13 +1595,9 @@
             "name": "ws_voice_busy",
             "type": 2,
             "code": "assign 1"
-          },
-          {
-            "name": "ws_voice_ready",
-            "type": 2,
-            "code": "assign 0"
           }
-        ]
+        ],
+        "command": "stop_mtn 2"
       }
     ],
     "ws_manual_voice_finished_1#9": [
@@ -1795,17 +1643,11 @@
             "code": "equal 1"
           },
           {
-            "name": "ws_costume_due",
-            "type": 2,
-            "code": "assign 0"
-          },
-          {
             "name": "ws_caption_hold",
             "type": 2,
             "code": "assign 0"
           }
-        ],
-        "next_mtn": "ws_start_costume_timer#9"
+        ]
       }
     ],
     "ui_main#4": [
@@ -2227,6 +2069,180 @@
           }
         ]
       }
+    ],
+    "ws_action_finished_1#1": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_action_busy",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "next_mtn": "ws_action_gap#1"
+      }
+    ],
+    "ws_action_gap#1": [
+      {
+        "name": "wait",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 5000,
+        "var_floats": [],
+        "next_mtn": "ws_action_ready#1"
+      }
+    ],
+    "ws_action_ready#1": [
+      {
+        "name": "ready",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_action_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_voice_finished_1#2": [
+      {
+        "name": "run",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "selected_costume",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 2,
+            "code": "assign 0"
+          },
+          {
+            "name": "ws_voice_busy",
+            "type": 1,
+            "code": "equal 1"
+          },
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 0"
+          }
+        ],
+        "next_mtn": "ws_voice_gap#2"
+      }
+    ],
+    "ws_voice_gap#2": [
+      {
+        "name": "wait",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 10000,
+        "var_floats": [],
+        "next_mtn": "ws_voice_ready#2"
+      }
+    ],
+    "ws_voice_ready#2": [
+      {
+        "name": "ready",
+        "priority": 9,
+        "interruptable": true,
+        "motion_duration": 1,
+        "var_floats": [
+          {
+            "name": "ws_voice_ready",
+            "type": 2,
+            "code": "assign 1"
+          }
+        ]
+      }
+    ],
+    "ws_pick_action_1#1": [
+      {"name":"0","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 0"},{"name":"ws_next_action_1","type":2,"code":"assign 1"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_0"},
+      {"name":"1","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 1"},{"name":"ws_next_action_1","type":2,"code":"assign 2"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_1"},
+      {"name":"2","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 2"},{"name":"ws_next_action_1","type":2,"code":"assign 3"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_2"},
+      {"name":"3","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 3"},{"name":"ws_next_action_1","type":2,"code":"assign 4"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_3"},
+      {"name":"4","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 4"},{"name":"ws_next_action_1","type":2,"code":"assign 5"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_4"},
+      {"name":"5","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 5"},{"name":"ws_next_action_1","type":2,"code":"assign 6"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_5"},
+      {"name":"6","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 6"},{"name":"ws_next_action_1","type":2,"code":"assign 7"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_6"},
+      {"name":"7","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 7"},{"name":"ws_next_action_1","type":2,"code":"assign 8"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_7"},
+      {"name":"8","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 8"},{"name":"ws_next_action_1","type":2,"code":"assign 9"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_8"},
+      {"name":"9","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 9"},{"name":"ws_next_action_1","type":2,"code":"assign 10"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_9"},
+      {"name":"10","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 10"},{"name":"ws_next_action_1","type":2,"code":"assign 11"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_10"},
+      {"name":"11","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 11"},{"name":"ws_next_action_1","type":2,"code":"assign 12"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_11"},
+      {"name":"12","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 12"},{"name":"ws_next_action_1","type":2,"code":"assign 13"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_12"},
+      {"name":"13","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 13"},{"name":"ws_next_action_1","type":2,"code":"assign 14"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_13"},
+      {"name":"14","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 14"},{"name":"ws_next_action_1","type":2,"code":"assign 15"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_14"},
+      {"name":"15","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 15"},{"name":"ws_next_action_1","type":2,"code":"assign 16"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_15"},
+      {"name":"16","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 16"},{"name":"ws_next_action_1","type":2,"code":"assign 17"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_16"},
+      {"name":"17","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 17"},{"name":"ws_next_action_1","type":2,"code":"assign 18"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_17"},
+      {"name":"18","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 18"},{"name":"ws_next_action_1","type":2,"code":"assign 19"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_18"},
+      {"name":"19","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 19"},{"name":"ws_next_action_1","type":2,"code":"assign 20"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_19"},
+      {"name":"20","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 20"},{"name":"ws_next_action_1","type":2,"code":"assign 21"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_20"},
+      {"name":"21","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 21"},{"name":"ws_next_action_1","type":2,"code":"assign 22"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_21"},
+      {"name":"22","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 22"},{"name":"ws_next_action_1","type":2,"code":"assign 23"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_22"},
+      {"name":"23","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 23"},{"name":"ws_next_action_1","type":2,"code":"assign 24"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_23"},
+      {"name":"24","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"equal 24"},{"name":"ws_next_action_1","type":2,"code":"assign 25"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_24"},
+      {"name":"25","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_action_1","type":1,"code":"greater_equal 25"},{"name":"ws_next_action_1","type":2,"code":"assign 0"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_action_run:action_25"}
+    ],
+    "ws_pick_voice_1#2": [
+      {"name":"0","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 0"},{"name":"ws_next_voice","type":2,"code":"assign 1"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_0"},
+      {"name":"1","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 1"},{"name":"ws_next_voice","type":2,"code":"assign 2"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_1"},
+      {"name":"2","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 2"},{"name":"ws_next_voice","type":2,"code":"assign 3"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_2"},
+      {"name":"3","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 3"},{"name":"ws_next_voice","type":2,"code":"assign 4"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_3"},
+      {"name":"4","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 4"},{"name":"ws_next_voice","type":2,"code":"assign 5"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_4"},
+      {"name":"5","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 5"},{"name":"ws_next_voice","type":2,"code":"assign 6"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_5"},
+      {"name":"6","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 6"},{"name":"ws_next_voice","type":2,"code":"assign 7"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_6"},
+      {"name":"7","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 7"},{"name":"ws_next_voice","type":2,"code":"assign 8"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_7"},
+      {"name":"8","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 8"},{"name":"ws_next_voice","type":2,"code":"assign 9"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_8"},
+      {"name":"9","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 9"},{"name":"ws_next_voice","type":2,"code":"assign 10"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_9"},
+      {"name":"10","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 10"},{"name":"ws_next_voice","type":2,"code":"assign 11"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_10"},
+      {"name":"11","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 11"},{"name":"ws_next_voice","type":2,"code":"assign 12"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_11"},
+      {"name":"12","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 12"},{"name":"ws_next_voice","type":2,"code":"assign 13"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_12"},
+      {"name":"13","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 13"},{"name":"ws_next_voice","type":2,"code":"assign 14"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_13"},
+      {"name":"14","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"greater_equal 14"},{"name":"ws_next_voice","type":2,"code":"assign 0"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_1_1#2:voice_14"}
+    ],
+    "ws_pick_silent_1#2": [
+      {"name":"0","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 0"},{"name":"ws_next_voice","type":2,"code":"assign 1"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_0"},
+      {"name":"1","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 1"},{"name":"ws_next_voice","type":2,"code":"assign 2"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_1"},
+      {"name":"2","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 2"},{"name":"ws_next_voice","type":2,"code":"assign 3"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_2"},
+      {"name":"3","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 3"},{"name":"ws_next_voice","type":2,"code":"assign 4"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_3"},
+      {"name":"4","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 4"},{"name":"ws_next_voice","type":2,"code":"assign 5"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_4"},
+      {"name":"5","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 5"},{"name":"ws_next_voice","type":2,"code":"assign 6"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_5"},
+      {"name":"6","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 6"},{"name":"ws_next_voice","type":2,"code":"assign 7"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_6"},
+      {"name":"7","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 7"},{"name":"ws_next_voice","type":2,"code":"assign 8"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_7"},
+      {"name":"8","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 8"},{"name":"ws_next_voice","type":2,"code":"assign 9"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_8"},
+      {"name":"9","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 9"},{"name":"ws_next_voice","type":2,"code":"assign 10"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_9"},
+      {"name":"10","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 10"},{"name":"ws_next_voice","type":2,"code":"assign 11"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_10"},
+      {"name":"11","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 11"},{"name":"ws_next_voice","type":2,"code":"assign 12"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_11"},
+      {"name":"12","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 12"},{"name":"ws_next_voice","type":2,"code":"assign 13"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_12"},
+      {"name":"13","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"equal 13"},{"name":"ws_next_voice","type":2,"code":"assign 14"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_13"},
+      {"name":"14","priority":9,"interruptable":true,"motion_duration":1,"var_floats":[{"name":"ws_next_voice","type":1,"code":"greater_equal 14"},{"name":"ws_next_voice","type":2,"code":"assign 0"}],"command":"start_mtn garupa_l2d_carrier_mana_costume_001 ws_voice_0_1#2:voice_14"}
     ]
   },
   "physics_v2": {},

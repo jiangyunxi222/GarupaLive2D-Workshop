@@ -824,7 +824,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -836,7 +836,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -848,7 +848,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -860,7 +860,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -872,7 +872,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -884,7 +884,7 @@
         "fade_out": 0,
         "fade_in_loop": 0,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -896,7 +896,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -908,7 +908,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -920,7 +920,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -932,7 +932,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -944,7 +944,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -956,7 +956,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -968,7 +968,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -980,7 +980,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -992,7 +992,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1004,7 +1004,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1016,7 +1016,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1028,7 +1028,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1040,7 +1040,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1052,7 +1052,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1064,7 +1064,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1076,7 +1076,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1088,7 +1088,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1100,7 +1100,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1112,7 +1112,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1124,7 +1124,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1136,7 +1136,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1148,7 +1148,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1160,7 +1160,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1172,7 +1172,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1184,7 +1184,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1196,7 +1196,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1208,7 +1208,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1220,7 +1220,7 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1232,7 +1232,7 @@
         "fade_out": 0,
         "fade_in_loop": 800,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
       },
       {
@@ -1244,17 +1244,8 @@
         "fade_out": 0,
         "fade_in_loop": 1000,
         "file_loop": false,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#9; start_mtn ws_action_gap#8",
+        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_finished_24#1",
         "wrap_mode": 0
-      }
-    ],
-    "ws_action_gap#8": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 12000,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_action_ready_24#9"
       }
     ],
     "ws_voice_1_0#2": [
@@ -1534,7 +1525,7 @@
         "name": "voice_0",
         "sound": "assets/voices/curated_band6-04-076.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1542,7 +1533,7 @@
         "name": "voice_1",
         "sound": "assets/voices/curated_band6-05-008.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1550,7 +1541,7 @@
         "name": "voice_2",
         "sound": "assets/voices/curated_band6-05-025.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1558,7 +1549,7 @@
         "name": "voice_3",
         "sound": "assets/voices/curated_band6-05-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1566,7 +1557,7 @@
         "name": "voice_4",
         "sound": "assets/voices/curated_band6-06-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1574,7 +1565,7 @@
         "name": "voice_5",
         "sound": "assets/voices/curated_band6-07-056.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1582,7 +1573,7 @@
         "name": "voice_6",
         "sound": "assets/voices/curated_band6-08-012.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1590,7 +1581,7 @@
         "name": "voice_7",
         "sound": "assets/voices/curated_band6-08-044.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1598,7 +1589,7 @@
         "name": "voice_8",
         "sound": "assets/voices/curated_band6-09-003.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1606,7 +1597,7 @@
         "name": "voice_9",
         "sound": "assets/voices/curated_band6-09-043.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1614,7 +1605,7 @@
         "name": "voice_10",
         "sound": "assets/voices/curated_band6-11-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1622,7 +1613,7 @@
         "name": "voice_11",
         "sound": "assets/voices/curated_band6-13-031.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1630,7 +1621,7 @@
         "name": "voice_12",
         "sound": "assets/voices/curated_band6-13-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1638,7 +1629,7 @@
         "name": "voice_13",
         "sound": "assets/voices/curated_band6-13-039.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1646,7 +1637,7 @@
         "name": "voice_14",
         "sound": "assets/voices/curated_band6-15-002.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1654,7 +1645,7 @@
         "name": "voice_15",
         "sound": "assets/voices/curated_band6-15-007.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1662,7 +1653,7 @@
         "name": "voice_16",
         "sound": "assets/voices/curated_band6-16-032.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1670,7 +1661,7 @@
         "name": "voice_17",
         "sound": "assets/voices/curated_band6-16-080.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1678,7 +1669,7 @@
         "name": "voice_18",
         "sound": "assets/voices/curated_band6-16-085.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1686,7 +1677,7 @@
         "name": "voice_19",
         "sound": "assets/voices/curated_band6-17-004.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1694,7 +1685,7 @@
         "name": "voice_20",
         "sound": "assets/voices/curated_band6-20-034.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1702,7 +1693,7 @@
         "name": "voice_21",
         "sound": "assets/voices/curated_band6-20-035.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1710,7 +1701,7 @@
         "name": "voice_22",
         "sound": "assets/voices/curated_band6-15-030.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1718,7 +1709,7 @@
         "name": "voice_23",
         "sound": "assets/voices/curated_band6-20-063.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1726,7 +1717,7 @@
         "name": "voice_24",
         "sound": "assets/voices/curated_band6-04-045.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1734,7 +1725,7 @@
         "name": "voice_25",
         "sound": "assets/voices/curated_band6-08-010.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1742,7 +1733,7 @@
         "name": "voice_26",
         "sound": "assets/voices/curated_band6-19-067.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1750,7 +1741,7 @@
         "name": "voice_27",
         "sound": "assets/voices/curated_band6-07-002.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1758,7 +1749,7 @@
         "name": "voice_28",
         "sound": "assets/voices/curated_band6-18-043.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       },
@@ -1766,7 +1757,7 @@
         "name": "voice_29",
         "sound": "assets/voices/curated_band6-19-018.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true
       }
@@ -1776,7 +1767,7 @@
         "name": "voice_0",
         "sound": "assets/voices/curated_band6-04-076.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "哪里哪里。其实我一直对乐队有点兴趣的~\n就会觉得『普通』的感觉真好"
@@ -1785,7 +1776,7 @@
         "name": "voice_1",
         "sound": "assets/voices/curated_band6-05-008.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "嗯嗯。我也买到了很酷的贝斯，真是太好了~\n大家都是黑色的乐器，真好啊~"
@@ -1794,7 +1785,7 @@
         "name": "voice_2",
         "sound": "assets/voices/curated_band6-05-025.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "经常能在街上看到背着乐器的高中生呢。\n也就是说，放学后就是抢夺录音棚的关键时间了"
@@ -1803,7 +1794,7 @@
         "name": "voice_3",
         "sound": "assets/voices/curated_band6-05-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "大概就是合唱社、吹奏乐社和其他学乐器的学生们\n都会报名参加的演奏会？"
@@ -1812,7 +1803,7 @@
         "name": "voice_4",
         "sound": "assets/voices/curated_band6-06-037.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "容貌秀丽，学业优秀，体育万能。\n不止如此，她从初中部开始就是学生会的成员了"
@@ -1821,7 +1812,7 @@
         "name": "voice_5",
         "sound": "assets/voices/curated_band6-07-056.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "唔，机会难得，干脆大家一起写吧。\n然后，采用写得最好的那个人的歌词"
@@ -1830,7 +1821,7 @@
         "name": "voice_6",
         "sound": "assets/voices/curated_band6-08-012.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "你们能喜欢真是太好了。\n不过，真没想到拿到的曲子竟然是小提琴曲呢~"
@@ -1839,7 +1830,7 @@
         "name": "voice_7",
         "sound": "assets/voices/curated_band6-08-044.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "这是把哪里的风景写成歌词了吧？\n读着读着就仿佛风景真的在眼前一样，很不错呢！"
@@ -1848,7 +1839,7 @@
         "name": "voice_8",
         "sound": "assets/voices/curated_band6-09-003.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "不过，放学后大家一起练习，然后回家路上到咖啡厅来聊天……\n呜呜，这就是我梦寐以求的普通的青春啊~！"
@@ -1857,7 +1848,7 @@
         "name": "voice_9",
         "sound": "assets/voices/curated_band6-09-043.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "演唱会活动就先用暂定的名字怎么样？\n正式的名字留到音乐节再想"
@@ -1866,7 +1857,7 @@
         "name": "voice_10",
         "sound": "assets/voices/curated_band6-11-022.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "嗯、嗯！这不是小白的错，\n只是因为主唱更容易引起别人的关注罢了……"
@@ -1875,7 +1866,7 @@
         "name": "voice_11",
         "sound": "assets/voices/curated_band6-13-031.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "我在手机上搜索了一下，这是排名最靠前的结果，\n首先，就得去找小白聊一聊了……！"
@@ -1884,7 +1875,7 @@
         "name": "voice_12",
         "sound": "assets/voices/curated_band6-13-036.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "结果还是没抓到小白……\n给她发短信也没回，\n我不知道该怎么和一个讨厌沟通的人说话……"
@@ -1893,7 +1884,7 @@
         "name": "voice_13",
         "sound": "assets/voices/curated_band6-13-039.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "我在小白的问题上有些想不通。\n普通朋友的相处之道真的好难。不知道大家都是怎么解决的……"
@@ -1902,7 +1893,7 @@
         "name": "voice_14",
         "sound": "assets/voices/curated_band6-15-002.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "啊，关于那件事。\n我倒是想和她聊，\n但小白直接就逃跑了……"
@@ -1911,7 +1902,7 @@
         "name": "voice_15",
         "sound": "assets/voices/curated_band6-15-007.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "小白一定会回来的。\n我们必须在这间教室里等到她回来为止"
@@ -1920,7 +1911,7 @@
         "name": "voice_16",
         "sound": "assets/voices/curated_band6-16-032.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "反正你也常常跟我们待在一起，\n那不如加入乐队更有意思！"
@@ -1929,7 +1920,7 @@
         "name": "voice_17",
         "sound": "assets/voices/curated_band6-16-080.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "啊哈哈，先不管炒可丽，我们去可丽饼店看看吧。\n想和大家一边吃东西一边聊一聊"
@@ -1938,7 +1929,7 @@
         "name": "voice_18",
         "sound": "assets/voices/curated_band6-16-085.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "嗯，一起去看演唱会，学习一下。\n其实，最近刚好有个活动适合我们去观摩~"
@@ -1947,7 +1938,7 @@
         "name": "voice_19",
         "sound": "assets/voices/curated_band6-17-004.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "毕竟都过去好久了，\n其他乐队也成长了吧？"
@@ -1956,7 +1947,7 @@
         "name": "voice_20",
         "sound": "assets/voices/curated_band6-20-034.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "（小白虽然看上去有点紧张，但她很享受呢。\n小筑和小透子也是。小瑠唯……也肯定\n在享受这一刻站在舞台上的感觉吧）"
@@ -1965,7 +1956,7 @@
         "name": "voice_21",
         "sound": "assets/voices/curated_band6-20-035.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "（我一直很向往这种能跟大家心意相通的感觉。\n我现在觉得……这大概就是青春吧！）"
@@ -1974,7 +1965,7 @@
         "name": "voice_22",
         "sound": "assets/voices/curated_band6-15-030.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "啊哈哈，这不是挺好的吗？\n总之，我们都很感谢八潮同学……唔？"
@@ -1983,7 +1974,7 @@
         "name": "voice_23",
         "sound": "assets/voices/curated_band6-20-063.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "那个，要不要把它当成我们的目标？\n找到我们的光辉，终有一天要抵达那片闪闪发光的景色"
@@ -1992,7 +1983,7 @@
         "name": "voice_24",
         "sound": "assets/voices/curated_band6-04-045.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "哎呀，抱歉抱歉。\n我看你们聊得很开心的样子"
@@ -2001,7 +1992,7 @@
         "name": "voice_25",
         "sound": "assets/voices/curated_band6-08-010.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "哎呀，不是那么了不起的东西。\n光是整理就花了好长时间"
@@ -2010,7 +2001,7 @@
         "name": "voice_26",
         "sound": "assets/voices/curated_band6-19-067.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "小提琴小提琴……\n还想加点古典乐的词进去"
@@ -2019,7 +2010,7 @@
         "name": "voice_27",
         "sound": "assets/voices/curated_band6-07-002.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "还好能重新获批使用这间教室。\n我差点以为要出大事了呢~"
@@ -2028,7 +2019,7 @@
         "name": "voice_28",
         "sound": "assets/voices/curated_band6-18-043.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "咦？怎么了，很奇怪吗？\n我是看着小透子的设计图做的……"
@@ -2037,29 +2028,10 @@
         "name": "voice_29",
         "sound": "assets/voices/curated_band6-19-018.wav",
         "command": "lip_sync enforce",
-        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#9; start_mtn ws_voice_gap#7",
+        "post_command": "lip_sync enable; start_mtn garupa_l2d_carrier_nanami ws_voice_finished_24#2",
         "priority": 9,
         "interruptable": true,
         "text": "少女乐团派对的演唱会时，\n我也感受到了同样的心情"
-      }
-    ],
-    "ws_voice_run#6": [
-      {
-        "name": "captions_1_0",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 1,
-        "var_floats": [],
-        "next_mtn": "ws_voice_1_1#2"
-      }
-    ],
-    "ws_voice_gap#7": [
-      {
-        "name": "run",
-        "priority": 9,
-        "interruptable": true,
-        "motion_duration": 2500,
-        "post_command": "start_mtn garupa_l2d_carrier_nanami ws_voice_ready_24#9"
       }
     ]
   },

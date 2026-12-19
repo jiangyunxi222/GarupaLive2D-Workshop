@@ -14,12 +14,12 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model.json": "7b47c6962622be1d1f0bc1f8bc3ab88b9be46e9b0ec4a1219c2b0d0a8108ecd7",
-    "002_costume.model.json": "797d0f6a0206220321b126ce1f300e62f698de30d16743556a5667a4e78d0954",
-    "003_costume.model.json": "70b5021ecf5deecb2cf75f8dc9ed6c9b38e1e1ff908b359c309aad8c32847820",
-    "004_costume.model.json": "db6f4152f556d227d8759d0e52d10cbac2121b92f0ce595e08108d67273e0de0",
-    "005_costume.model.json": "9b0c098f418a98e0506d028975e001a3283178002678b96fec7180d34dd17e6f",
-    "00_integrated.model.json": "147987a2bc2c9ee0001f4628bd07409761a2bbee7a69f241eb6f34bdd2e4b10f",
+    "001_costume.model.json": "747dfabc992c3b881b1f3c2eeaa468448b3e9da00b04d7ec05ce337965399831",
+    "002_costume.model.json": "b1ebd4adbde135c5cfff06e05a705c9fb37bf3a4b4424e534921474e87dfbbf4",
+    "003_costume.model.json": "8c09bd3f8f4a2a69f49b66c861f81b3c32ba359fd3b077b9b518c27945784080",
+    "004_costume.model.json": "9addd6ff997996ce02220aa2cbe1eb6174acc1abf94b101ea9091e324b92c0da",
+    "005_costume.model.json": "26510cce6d98b39b1332d5a8476a968a6bf090cb4e98feab690e15ba5f5fbc78",
+    "00_integrated.model.json": "430d1642bb5dd967a647f7c1face549f9e13441bdcb38203cf4c4384c687a81e",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0a15919c5dd98ceb5e98abd47712e173.exp.json": "373e3071448da9fb8fba5af570acf806592470a12e3a7343a8e9cbcf68c95d3c",
     "assets/expressions/14206a056f3a8192e92a2731e7da16c4.exp.json": "79009e80dc7173a4194743a9eedbab6c8cf85839dd74e7f9bbf2de2743ea127b",
@@ -2097,5 +2097,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }

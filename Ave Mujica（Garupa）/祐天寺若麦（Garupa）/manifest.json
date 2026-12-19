@@ -14,9 +14,9 @@
   "viewerex_runtime_verified": false,
   "policy_revision": 3,
   "files_sha256": {
-    "001_costume.model.json": "dc65178f20def1eae88440d4ce9947180ca529e62f0133cc252224fa8bb2dcb1",
-    "002_costume.model.json": "245f9a7f3b2fa2f2e23d0145e19ae07b796af39886442d7993e7e1f5e425d9ea",
-    "00_integrated.model.json": "aa689b8350d2f2ac51f6616fb521490c8ed9d93947a60a8fd6a3a31fb103f1af",
+    "001_costume.model.json": "1a21a33d61b3ae62aed752e6469c71813a65cfc34baa59a4eb4b2d7cc1e88dc7",
+    "002_costume.model.json": "33ae1569601ded2791ea7eb550fa81f7be8a4b51001733b8592ebc1b99957f8a",
+    "00_integrated.model.json": "c695035e8b485d2c9fe6ad2513b16c5eb5a3c07394742f3b5c3df00852e428c0",
     "assets/anchor/transparent.png": "43739c566e26fd7cb88f69d3864ea34740372f5ee99acac169e090beffbce5c6",
     "assets/expressions/0a4380aa2436a364fd9da1a02028825d.exp.json": "ad2f94d92f7a4dd3c3814afc20eed3e0e6d1b824329facdad570f9cbe1a59c37",
     "assets/expressions/0bd239d79b21126cdca2af4c487da014.exp.json": "a74688930752bab22cbda028ce0584620c8d40d606d4bd100c37289e883affd0",
@@ -1254,5 +1254,11 @@
   },
   "ex_choice_timeout_ms": 30000,
   "menu_caption_guard": true,
-  "hold_action_end": true
+  "hold_action_end": true,
+  "ordered_loops": {
+    "action_gap_ms": 5000,
+    "voice_gap_ms": 10000,
+    "costume_interval_ms": 30000,
+    "action_cursor": "per_costume"
+  }
 }
